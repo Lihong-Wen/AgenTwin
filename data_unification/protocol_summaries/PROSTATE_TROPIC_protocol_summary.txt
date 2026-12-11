@@ -1,0 +1,283 @@
+EFC6193 / TROPIC PROTOCOL
+LLM-ready structured trial summary
+Source document: Sanofi Study Protocol Tropic.pdf (Amended Protocol 5, 21-Jul-2008)
+Compound: XRP6258 (cabazitaxel)
+Sponsor: sanofi-aventis
+Trial registry: NCT00417079; EudraCT 2006-003087-59; IND 56,999
+Study title:
+A Randomized, Open Label Multi-Center Study of XRP6258 At 25 mg/m^2 in Combination With Prednisone Every 3 Weeks Compared To Mitoxantrone in Combination With Prednisone For The Treatment of Hormone Refractory Metastatic Prostate Cancer Previously Treated With A Taxotere-Containing Regimen.
+
+DATA-AVAILABILITY NOTE (added by data team)
+- Project Data Sphere shared only the MITOXANTRONE/PREDNISONE control arm (Arm A).
+- 371 patients all coded ARMCD = "A" with ARM = "MITOXANTRONE/PREDNISONE".
+- The cabazitaxel/prednisone experimental arm patients are NOT in our dataset.
+- Paper text must NOT phrase results as "evaluated on cabazitaxel patients".
+
+======================================================================
+1. HIGH-LEVEL TRIAL IDENTITY
+======================================================================
+Study identifiers
+- Sponsor protocol number: EFC6193
+- Compound code: XRP6258 / RPR116258 (cabazitaxel)
+- Study name: TROPIC
+- Phase: III
+- Design: prospective, randomized, open-label, multi-center, multi-national, two-arm
+- Disease setting: hormone refractory metastatic prostate cancer (HRPC) previously treated with a docetaxel-containing regimen (i.e. mCRPC post-docetaxel)
+
+Core scientific question
+- Does cabazitaxel + prednisone improve overall survival vs mitoxantrone + prednisone in mCRPC patients who have already progressed on/after docetaxel?
+
+======================================================================
+2. ARMS
+======================================================================
+Arm A (control, IN OUR DATASET, n=371)
+- Mitoxantrone 12 mg/m^2 IV Day 1 every 3 weeks
+- + prednisone 10 mg orally daily (or prednisolone 10 mg orally daily where prednisone unavailable)
+- Treat until disease progression, death, unacceptable toxicity, or up to 10 cycles maximum
+- Cumulative mitoxantrone capped at <= 140 mg/m^2 (cardiotoxicity ceiling)
+
+Arm B (experimental, NOT IN OUR DATASET)
+- XRP6258 (cabazitaxel) 25 mg/m^2 IV Day 1 every 3 weeks
+- + prednisone 10 mg orally daily
+- Treat until progression, death, toxicity, or up to 10 cycles maximum
+
+Randomization
+- IVRS-based; stratified
+- All patients should begin protocol treatment within 96 hours of randomization
+
+======================================================================
+3. ELIGIBILITY (KEY)
+======================================================================
+Inclusion (core)
+1) Histologically/cytologically proven prostate adenocarcinoma, hormone-refractory, AND prior Taxotere (docetaxel)-containing regimen, with documented progression
+2) Measurable OR non-measurable disease (RECIST measurable >= 10 mm spiral CT/MRI; OR PSA progression criteria with sequential rises)
+3) Prior castration (orchiectomy and/or LH-RH agonist); LH-RH agonists must continue during study
+4) Life expectancy > 2 months
+5) ECOG PS 0-2
+6) Age >= 18 years
+7) Adequate organ function (ANC > 1.5e9/L, Hb > 10 g/dL, Plt > 100e9/L, total bilirubin < ULN, AST/ALT < 1.5x ULN, creatinine < 1.5x ULN)
+
+Exclusion (core)
+1) Prior mitoxantrone
+2) Prior cumulative docetaxel < 225 mg/m^2 (i.e. inadequate prior exposure)
+3) Prior radiotherapy to >= 40% of bone marrow
+4) Recent surgery / radiation / chemo / anti-cancer therapy within 4 weeks
+5) Active grade >= 2 peripheral neuropathy
+6) Active grade >= 2 stomatitis
+7) Active second cancer or prior malignancy disease-free <= 5 years (basal cell skin cancer adequately treated allowed)
+8) Brain or leptomeningeal involvement
+9) Severe (grade >= 3) hypersensitivity to polysorbate 80 (relevant to Arm B)
+10) Severe hypersensitivity / intolerance to prednisone
+11) Uncontrolled cardiac arrhythmias, angina, hypertension; CHF history; MI within last 6 months
+12) LVEF <= 50% (MUGA or echo)
+13) Uncontrolled diabetes, GERD, active infection requiring systemic antibiotic/antifungal
+14) Concurrent strong CYP3A4/5 inhibitors (one-week washout required)
+
+======================================================================
+4. CYCLE STRUCTURE & PREMEDICATION
+======================================================================
+Cycle length: 21 days
+Maximum cycles: 10
+Stop criteria: progression, death, unacceptable toxicity, or 10 cycles reached
+
+Premedication (mandatory for Arm B; recommended for Arm A H2 only)
+Arm B (cabazitaxel) - all required IV >= 30 minutes before cabazitaxel:
+- Antihistamine: dexchlorpheniramine 5 mg OR diphenhydramine 25 mg OR equivalent
+- Steroid: dexamethasone 8 mg IV OR equivalent
+- H2 antagonist: ranitidine (NOT cimetidine) OR equivalent
+
+Arm A (mitoxantrone)
+- H2 antagonist (ranitidine, NOT cimetidine) recommended
+- Antiemetic prophylaxis (ondansetron / granisetron / dolasetron) per investigator discretion
+- Premedication otherwise at physician's discretion
+
+Antiemetic prophylaxis (both arms)
+- Recommended for Arm B in all cycles (metoclopramide as default)
+- Stronger prophylaxis (5-HT3 antagonist) if grade >= 3 nausea/vomiting in prior cycle
+
+Prophylactic G-CSF
+- NOT permitted in Cycle 1
+- Permitted from Cycle 2 onward at investigator discretion
+
+======================================================================
+5. DOSE MODIFICATION RULES (CORE FOR AGENT CHECK + REVISE)
+======================================================================
+General rules
+- Only ONE dose reduction allowed per patient.
+- A second required reduction = patient goes off study.
+- Dose, once reduced, must NOT be re-escalated.
+- Treatment delay <= 2 weeks. If delay > 2 weeks => off study.
+- Delay >= 4 days must be justified in CRF.
+
+Dose levels
+- Arm A: mitoxantrone 12 -> 10 mg/m^2
+- Arm B: XRP6258 25 -> 20 mg/m^2
+
+5.1 Hematologic toxicity (Table 1)
+Neutropenia grade 4 (or grade 3 with: duration >= 7 days OR T >= 38.5 C OR T >= 38.1 C x3 in 24 h OR infection)
+- Delay next infusion until ANC >= 1.5 e9/L (max 2 weeks delay)
+- 1st episode: prophylactic G-CSF in subsequent cycles
+- 2nd episode: dose reduction (12->10 or 25->20)
+- 3rd episode: WITHDRAW from study treatment
+
+Thrombocytopenia
+- Grade 3: delay until platelets >= 75 e9/L; no dose reduction
+- Grade 4: delay until plt >= 75 e9/L AND dose reduce; if recurs, WITHDRAW
+
+5.2 Hypersensitivity (mainly Arm B; same rules apply if Arm A has reaction)
+Mild (localized pruritus / flushing / rash):
+- Slow infusion until symptoms recover; complete at planned rate
+- Same premed next cycle
+
+Moderate (generalized rash, mild dyspnea, hypotension SBP > 80 mmHg):
+- Stop infusion
+- IV diphenhydramine 50 mg + IV dexamethasone 10 mg
+- Reinfuse within 24 h if appropriate
+- Re-administer premedication if reinfusion > 3 h after interruption
+- All subsequent infusions over 2 hours
+
+Severe (bronchospasm, generalized urticaria, SBP <= 80 mmHg, angioedema):
+- Stop infusion; same drugs as moderate + epinephrine / bronchodilator / IV plasma expanders
+- Reinfuse within 24 h if appropriate; subsequent infusions over 2 hours
+- If severe reaction recurs: OFF protocol
+
+Anaphylaxis (NCI grade 4)
+- NO FURTHER PROTOCOL TREATMENT
+
+5.3 Nausea/vomiting
+- Grade >= 3 despite appropriate antiemetic: dose reduce
+- Grade >= 3 despite dose reduction: OFF study
+
+5.4 Diarrhea
+- After first episode: loperamide 4 mg PO then 2 mg per new episode (max 16 mg/day)
+- Grade >= 3 despite loperamide: dose reduce
+- Grade >= 3 despite dose reduction: OFF study
+
+5.5 Stomatitis
+- Grade 3: hold until grade <= 1, then dose reduce for all remaining doses
+- Grade 4: OFF study
+
+5.6 Peripheral neuropathy
+- Grade <= 1: no change
+- Grade 2: dose reduce
+- Grade 3: OFF protocol
+
+5.7 Liver toxicity
+- AST/ALT > 1.5x ULN OR bilirubin > ULN: delay <= 2 weeks until recovery
+- Then resume at reduced dose
+
+5.8 Other toxicities
+- Grade 2: symptomatic management, no dose reduction
+- Grade >= 3 (except alopecia): hold until grade <= 2, then resume at reduced dose
+
+5.9 Mitoxantrone-specific cardiac (Arm A only)
+- Cumulative mitoxantrone <= 140 mg/m^2 (HARD CAP)
+- Baseline LVEF before registration
+- LVEF before every other cycle
+- Off-treatment LVEF every month if LVEF dropped >= 10% or below 50% during treatment
+- CHF symptoms / LVEF decrease >= 10% AND <50%: WITHDRAW
+
+5.10 Alopecia and nail changes
+- No dose modification
+
+======================================================================
+6. CONCOMITANT TREATMENTS
+======================================================================
+Allowed during treatment
+- LH-RH agonists (must continue if started before study)
+- Steroids for new adrenal failure
+- Hormones for non-disease conditions (e.g. insulin)
+- Bisphosphonates (stable dose >= 12 weeks before enrollment; may discontinue during study)
+- G-CSF / GM-CSF therapeutically (recorded on CRF); prophylactic G-CSF from Cycle 2 onward
+- Blood/blood-product transfusions (irradiated)
+- NSAIDs (ibuprofen 400-800 mg TID) for myalgia / tumor pain
+- Narcotics
+
+Not allowed during treatment
+- Other anticancer therapy (chemo, radio, hormones except listed)
+- Other investigational drugs
+- Strong CYP3A4/5 inhibitors
+
+======================================================================
+7. ENDPOINTS
+======================================================================
+Primary
+- Overall Survival (OS) - randomization to death from any cause
+
+Secondary
+- PSA Response (per Bubley criteria)
+- PSA Progression
+- Progression-Free Survival (PFS) = first of: tumor progression by RECIST OR PSA progression OR pain progression OR death
+- Overall Response Rate (ORR) by RECIST
+- Pain Response
+- Pain Progression
+- Safety (AEs, dose modifications, dose delays, dose reductions)
+- Pharmacokinetics of XRP6258 and metabolite RPR123142
+
+======================================================================
+8. SAMPLE SIZE & TIMELINE
+======================================================================
+- Approximately 360 patients per arm (~720 total)
+- Designed to observe at least 511 deaths
+- Approximately 150 centers worldwide (except Japan)
+
+======================================================================
+9. AGENT-CONDITIONING FACT SHEET (SHORT FORM)
+======================================================================
+Trial: TROPIC / EFC6193 / NCT00417079
+Disease: hormone-refractory metastatic prostate cancer (mCRPC) previously docetaxel-treated
+Phase: III, open-label, randomized, two-arm
+
+Arms
+- A (control, ours): mitoxantrone 12 mg/m^2 IV q3w + prednisone 10 mg PO daily
+- B (experimental, not ours): cabazitaxel 25 mg/m^2 IV q3w + prednisone 10 mg PO daily
+
+Cycle: 21 days, max 10 cycles
+Max delay: 2 weeks; max 1 dose reduction per patient
+
+Dose levels (single reduction step)
+- Arm A: 12 -> 10 mg/m^2 mitoxantrone
+- Arm B: 25 -> 20 mg/m^2 cabazitaxel
+
+Premedication (Arm B mandatory; Arm A H2 only recommended)
+- Antihistamine + dexamethasone 8 mg IV + ranitidine, all >= 30 min pre-infusion
+
+Mandatory G-CSF rules
+- No prophylactic G-CSF in Cycle 1
+- Reactive G-CSF after first grade-4 / complicated grade-3 neutropenia
+
+Off-treatment triggers (any of):
+- Disease progression (RECIST/PSA/pain/death)
+- 3rd grade-4 neutropenic episode
+- 2nd grade-4 thrombocytopenia
+- Recurrent severe hypersensitivity
+- Anaphylaxis
+- Grade 4 stomatitis
+- Grade 3 peripheral neuropathy
+- Grade >= 3 nausea/vomiting/diarrhea despite dose reduction
+- Liver toxicity not recovered within 2-week delay
+- Treatment delay > 2 weeks
+- Mitoxantrone cumulative > 140 mg/m^2 (Arm A)
+- LVEF drop >= 10% AND < 50% (Arm A)
+- CHF symptoms confirmed (Arm A)
+
+Cycle 1 special rules
+- No prophylactic G-CSF
+- Special vigilance during first 2 cabazitaxel infusions for hypersensitivity
+
+Endpoints (primary): OS
+
+Recommended dynamic patient-conditioning fields
+- arm: A or B
+- current cycle number (1 .. 10)
+- day from C1D1
+- latest ANC / Plt / Hb / bilirubin / AST / ALT / creatinine
+- ECOG PS
+- presence of grade >= 3 toxicity history flag (per category)
+- prior G-CSF use flag
+- cumulative mitoxantrone (Arm A only)
+- latest LVEF (Arm A only)
+- prior dose reduction flag (only one allowed)
+- accumulated treatment delay days
+
+End of LLM-ready protocol summary.

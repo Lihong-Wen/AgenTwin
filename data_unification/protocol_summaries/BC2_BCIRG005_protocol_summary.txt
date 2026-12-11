@@ -1,0 +1,319 @@
+BCIRG 005 / TAX GMA 301 PROTOCOL
+LLM-ready structured trial summary
+Source document: sanofi_xrp6976_tax_gma_301_study_protocol.pdf (Final 17-Mar-2000, Amendment 4 17-Mar-2005)
+Sponsor: Aventis Pharma Inc / BCIRG (Breast Cancer International Research Group)
+Trial registry: NCT00312208; Taxotere IND 35,555
+Study title:
+A Multicenter Phase III Randomized Trial Comparing Docetaxel in Combination with Doxorubicin and Cyclophosphamide (TAC) versus Doxorubicin and Cyclophosphamide followed by Docetaxel (AC -> T) as Adjuvant Treatment of Operable Breast Cancer HER2neu-Negative Patients with Positive Axillary Lymph Nodes.
+
+DATA-AVAILABILITY NOTE (added by data team)
+- Project Data Sphere shared only the AC -> T arm.
+- 1650 patients all coded TREAT = "AC->T" (in raw rando.sas7bdat).
+- The TAC experimental arm patients are NOT in our dataset.
+- Both arms used docetaxel; TAC was the more intensive triplet, AC->T was the sequential standard.
+- Paper text should describe AC->T as "the sequential AC followed by docetaxel arm of BCIRG 005", not as "control" (both arms include docetaxel).
+
+======================================================================
+1. HIGH-LEVEL TRIAL IDENTITY
+======================================================================
+Study identifiers
+- BCIRG protocol number: BCIRG 005
+- Sponsor protocol number: TAX GMA 301
+- Compound: Docetaxel (Taxotere)
+- Phase: III
+- Design: prospective, non-blinded, randomized, multicenter, two-arm
+- Disease setting: operable HER2neu-negative breast cancer, axillary node-positive (pN1+), adjuvant therapy after definitive surgery
+
+Core scientific question
+- Does TAC (docetaxel + doxorubicin + cyclophosphamide) differ from AC -> T (doxorubicin + cyclophosphamide x4 followed by docetaxel x4) in disease-free survival (DFS) for HER2neu-negative node-positive patients?
+
+Stratification
+- Center
+- Number of involved axillary lymph nodes (1-3 vs >=4)
+- Hormone receptor status (ER+ and/or PR+ vs both negative)
+
+======================================================================
+2. ARMS
+======================================================================
+Arm AC -> T (sequential, IN OUR DATASET, n=1650)
+- AC x 4 cycles: doxorubicin 60 mg/m^2 IV bolus + cyclophosphamide 600 mg/m^2 IV, Day 1, q3w
+- Followed by T x 4 cycles: docetaxel 100 mg/m^2 IV over 1 hour, Day 1, q3w
+- Total 8 cycles (~24 weeks)
+
+Arm TAC (combination, NOT IN OUR DATASET)
+- TAC x 6 cycles: docetaxel 75 mg/m^2 IV over 1 hour + doxorubicin 50 mg/m^2 IV bolus + cyclophosphamide 500 mg/m^2 IV, Day 1, q3w
+- Sequence on Day 1: doxorubicin -> cyclophosphamide -> docetaxel
+- Total 6 cycles (~18 weeks)
+
+======================================================================
+3. ELIGIBILITY (KEY)
+======================================================================
+Inclusion (core)
+1) Histologically proven breast cancer; surgery within 60 days of registration
+2) Definitive surgery: mastectomy OR breast-conserving surgery WITH axillary lymph node dissection (T1-3, N0-1, M0). Margins free of invasive cancer and DCIS
+3) At least one positive axillary lymph node (pN1+) among >= 6 resected nodes
+4) HER2neu NEGATIVE (FISH, centrally confirmed)
+5) ER and/or PR analysis on primary tumor, results known prior to randomization
+6) Age 18-70 years
+7) Karnofsky PS >= 80%
+8) Normal cardiac function (LVEF MUGA/echo within 3 months, ECG)
+9) Labs (within 14 days of registration):
+   - ANC >= 2.0e9/L; platelets >= 100e9/L; Hb >= 10 g/dL
+   - Bilirubin < 1x ULN; AST/ALT <= 2.5x ULN; ALK <= 5x ULN
+   - Patients with AST/ALT > 1.5x ULN AND ALK > 2.5x ULN are NOT eligible
+   - Creatinine <= 175 umol/L (2 mg/dL); CrCl >= 60 mL/min if borderline
+10) Complete staging: contralateral mammography, chest X-ray/CT, abdominal US/CT/MRI, bone scan
+11) Negative pregnancy test for women of childbearing potential
+12) Female only (males excluded)
+
+Exclusion (core)
+- Prior systemic anticancer therapy for breast cancer (chemo/hormone/immuno/gene therapy)
+- Prior anthracycline or taxoid for any malignancy
+- Prior radiotherapy for breast cancer
+- Bilateral invasive breast cancer
+- T4, N2, known N3, or M1 disease
+- Pre-existing motor or sensory neurotoxicity grade >= 2
+- Serious comorbid illness (CHF, unstable angina, MI within 1 year, uncontrolled HTN, high-risk arrhythmias, neurologic/psychiatric disorders preventing consent, active infection, active peptic ulcer, unstable diabetes)
+- Other malignancy (allowed: cured non-melanoma skin, in-situ cervix, others disease-free >= 10 yrs, ipsilateral DCIS, LCIS)
+- Chronic corticosteroids unless > 6 months pre-entry at <= 20 mg methylprednisolone equivalent
+- Concurrent ovarian HRT
+- Contraindication to corticosteroids
+- Concurrent investigational drug or other anti-cancer therapy
+- Male patients
+- Current SERM (raloxifene, tamoxifen) therapy
+
+======================================================================
+4. CYCLE STRUCTURE & PREMEDICATION
+======================================================================
+AC -> T total: 8 cycles (4 AC + 4 docetaxel), q3w
+TAC total: 6 cycles, q3w
+Maximum delay: 2 weeks per cycle (i.e. up to Day 35)
+
+Docetaxel premedication (mandatory both arms, only during docetaxel-containing cycles)
+- Dexamethasone 8 mg PO x 6 doses around docetaxel:
+  1) night before docetaxel
+  2) morning of docetaxel
+  3) 1 hour before docetaxel infusion
+  4) night of docetaxel chemo
+  5) morning after docetaxel
+  6) evening after docetaxel
+- Methylprednisolone 40 mg or prednisone 50 mg or prednisolone 50 mg as alternatives
+- Antihistamine + H2 blocker recommended (clinical judgment)
+
+Antiemetic prophylaxis (mandatory both arms)
+- 5-HT3 antagonist strongly recommended (ondansetron / granisetron / etc.)
+- Specific drug at investigator discretion
+
+Antibiotic prophylaxis (TAC arm only)
+- Ciprofloxacin 500 mg PO BID for 10 days starting Day 5 of each TAC cycle
+- AC -> T arm does NOT receive prophylactic antibiotics initially
+
+Prophylactic G-CSF
+- Granocyte 150 microg/m^2/day SC OR Neupogen 5 microg/kg/day SC
+- Starting Day 4, daily for 7 days through Day 11
+- Day 11 CBC: stop if ANC > 1.0e9/L; continue through Day 13 if ANC < 1.0e9/L
+- Indicated only after first FN/infection event, OR for delayed Day-21 ANC recovery
+- Primary prophylaxis (from C1) allowed at investigator discretion but not mandatory
+
+======================================================================
+5. DOSE MODIFICATION RULES (CORE FOR AGENT CHECK + REVISE)
+======================================================================
+General rules
+- Dose adjusted to the system showing greatest toxicity
+- Conflicting recommendations: most conservative wins
+- No re-escalation after reduction (EXCEPT for liver function tests that improve - see 5.4)
+- Maximum delay: 2 weeks per cycle
+- After 3rd FN/infection event => off chemotherapy (no further dose reduction)
+
+Dose reduction levels (single step per drug)
+AC -> T arm:
+- Doxorubicin: 60 -> 50 mg/m^2
+- Cyclophosphamide: 600 -> 500 mg/m^2
+- Docetaxel single agent: 100 -> 75 mg/m^2 (further to 60 mg/m^2 only for stomatitis or neuropathy)
+
+TAC arm:
+- Docetaxel: 75 -> 60 mg/m^2 (further to 50 mg/m^2 only for neuropathy)
+- Doxorubicin: 50 -> 40 mg/m^2
+- Cyclophosphamide: 500 -> 400 mg/m^2
+
+5.1 Hematologic
+Febrile neutropenia (T >= 38.5 C + ANC < 1.0e9/L)
+- 1st event: add prophylactic G-CSF for all subsequent cycles; AC->T also adds prophylactic ciprofloxacin
+- 2nd event: continue G-CSF; reduce all chemo doses (per Section 5.2.2)
+- 3rd event: off study (no further reduction)
+
+Severe (G3) or life-threatening (G4) infection with or without neutropenia
+- AC -> T arm: add prophylactic G-CSF + prophylactic ciprofloxacin to all remaining cycles
+- TAC arm: add G-CSF; ciprofloxacin already prophylactic
+
+Day-21 ANC < 1.5e9/L (delayed recovery)
+- Repeat CBC every other day until Day 35
+- Treat full dose as soon as ANC >= 1.5
+- Add G-CSF in remaining cycles if recovery occurs after Day 28
+- No recovery by Day 35: off chemotherapy
+
+Thrombocytopenia (Plt < 100e9/L on day of/before cycle)
+- Hold for max 2 weeks
+- AC: reduce doxorubicin 60 -> 50
+- T (single): reduce docetaxel 100 -> 75
+- TAC: reduce docetaxel 75 -> 60
+- 2-week mark with Plt > 50: treat with above reductions for all subsequent doses
+- 2-week mark with Plt <= 50: permanently discontinue all chemotherapy
+
+Anemia
+- Grade 2: blood transfusion or erythropoietin; chemo continues if Hb > 10 g/dL
+- Grade 3-4: dose reduce docetaxel (single 100->75; TAC 75->60)
+
+5.2 Non-hematologic
+Diarrhea grade >= 3
+- AC->T (T segment): docetaxel 100->75
+- AC->T (AC segment): doxorubicin 60->50
+- TAC: docetaxel 75->60
+- Recurrence despite reduction: off chemotherapy
+
+Stomatitis grade >= 3
+- TAC: docetaxel 75->60; recurrence: doxorubicin 50->40 (no further reduction)
+- AC->T (AC): doxorubicin 60->50; recurrence: doxorubicin 50->40
+- AC->T (T): docetaxel 100->75; recurrence: docetaxel 75->60
+
+Bilirubin abnormal: delay <= 2 weeks; no recovery -> off chemo
+
+Liver function (ASAT/ALAT/ALK abnormal, no relapse) - Tiered Table
+- AST/ALT <= 1.5x ULN AND ALK <= 5x ULN: no modification
+- AST/ALT 1.5-2.5x ULN AND ALK <= 2.5x ULN: no modification
+- AST/ALT 2.5-5x ULN AND ALK <= 2.5x ULN:
+  TAC: docetaxel 75->60 + doxorubicin 50->40
+  AC->T (AC): doxorubicin 60->50
+  AC->T (T): docetaxel 100->75
+- AST/ALT 1.5-5x ULN AND ALK 2.5-5x ULN: same reductions as above
+- AST/ALT > 5x ULN OR ALK > 5x ULN: delay <= 2 weeks; no recovery -> off chemo
+- Re-escalation allowed if liver tests recover on next cycle (UNIQUE EXCEPTION to non-re-escalation rule)
+
+Peripheral neuropathy grade 2
+TAC arm:
+- Delay chemo <= 2 weeks
+- Recovers to grade 1: docetaxel 75 -> 60 mg/m^2
+- Persists grade >= 2 for > 2 weeks: off chemo OR continue with doxorubicin + cyclophosphamide only
+- 2nd episode: docetaxel 60 -> 50 (no further reduction)
+
+AC -> T arm (T segment):
+- Delay docetaxel <= 2 weeks
+- Recovers to grade 1: docetaxel 100 -> 75
+- No recovery to grade 1 in 2 weeks: off chemo
+
+Peripheral neuropathy grade >= 3: off chemotherapy (any arm)
+
+Hypersensitivity: similar tiered protocol as docetaxel-containing trials (mild=slow, moderate=stop+IV steroids+antihistamine, severe=stop+epinephrine, anaphylaxis=off)
+
+======================================================================
+6. POST-CHEMOTHERAPY TREATMENT
+======================================================================
+Tamoxifen
+- For HR+ patients (ER+ or PR+), both arms
+- Tamoxifen 20 mg PO daily x 5 years
+- Start: 3-4 weeks after last chemotherapy
+- Switch to anastrozole 1 mg/day allowed for tamoxifen-related severe toxicities (post-menopausal only)
+- Total hormonal duration: <= 5 years
+
+Aromatase inhibitor extensions
+- Post-menopausal: tamoxifen 2-3 yr -> anastrozole or exemestane up to 5 yr total allowed
+- Post-5-year tamoxifen: letrozole up to 3 more years allowed
+
+Radiotherapy
+- After lumpectomy: postoperative RT after chemo completion mandatory
+- After mastectomy: per institutional guidelines / radiation oncologist discretion
+- Local guidelines collected per institution
+
+======================================================================
+7. ENDPOINTS
+======================================================================
+Primary
+- Disease-free survival (DFS) = randomization to first of: local/regional/distant relapse, second primary cancer (excluding cured basal/squamous skin and in-situ cervix), or death from any cause
+
+Secondary
+- Overall survival (OS) - randomization to death any cause
+- Toxicity / safety
+- Quality of life and socioeconomic outcomes
+- Pathological / molecular markers
+
+======================================================================
+8. SAMPLE SIZE & TIMELINE
+======================================================================
+- 3130 patients total (1565 per arm)
+- 3% post-randomization ineligibility allowed
+- Enrollment: August 2000 - March 2003
+- Follow-up: 10 years
+- Interim: 50% events (344 events)
+- Main: 688 events
+- Power 80%, alpha 0.05
+
+======================================================================
+9. AGENT-CONDITIONING FACT SHEET (SHORT FORM)
+======================================================================
+Trial: BCIRG 005 / TAX GMA 301 / NCT00312208
+Disease: HER2neu-negative node-positive operable breast cancer, adjuvant
+Phase: III, randomized, open-label, two-arm
+
+Arms
+- AC -> T (sequential, ours): doxorubicin 60 + cyclophosphamide 600 q3w x4, then docetaxel 100 q3w x4 (8 cycles, ~24 wk)
+- TAC (combination, not ours): docetaxel 75 + doxorubicin 50 + cyclophosphamide 500 q3w x6 (~18 wk)
+
+Cycle: 21 days
+Max delay: 2 weeks per cycle (Day 35 absolute)
+Max FN/infection events: 3 (3rd => off chemo)
+
+Dose levels (single step per drug, no re-escalation except liver)
+AC->T:
+- Doxorubicin 60 -> 50 mg/m^2
+- Cyclophosphamide 600 -> 500 mg/m^2
+- Docetaxel 100 -> 75 (-> 60 only for stomatitis/neuropathy)
+TAC:
+- Docetaxel 75 -> 60 (-> 50 for neuropathy)
+- Doxorubicin 50 -> 40 mg/m^2
+- Cyclophosphamide 500 -> 400 mg/m^2
+
+Mandatory premedication (docetaxel cycles only)
+- Dexamethasone 8 mg PO x 6 doses (-12, -3, -1, +12, +24, +36 h)
+
+Mandatory antibiotic prophylaxis
+- TAC ONLY: ciprofloxacin 500 mg PO BID days 5-14 each cycle
+- AC->T: NO routine prophylaxis (added only after first FN/infection)
+
+G-CSF rules
+- No mandatory primary prophylaxis (allowed if investigator chooses)
+- Mandatory after first FN/infection event in subsequent cycles
+- Schedule: Granocyte 150 microg/m^2 OR Neupogen 5 microg/kg, SC daily Day 4-11 (extend to Day 13 if ANC < 1.0)
+
+Off-treatment triggers (any of)
+- Day 35 still ANC < 1.5e9/L
+- 3rd FN/infection event
+- Plt <= 50e9/L after 2-week delay
+- Bilirubin abnormality not recovered in 2 weeks
+- AST/ALT or ALK > 5x ULN not recovered in 2 weeks
+- Peripheral neuropathy grade >= 3
+- Recurrent grade >= 3 diarrhea/stomatitis despite dose reduction
+- Recurrent severe hypersensitivity
+- Anaphylaxis
+- Disease relapse (DFS event)
+
+Endpoints (primary): DFS
+
+Recommended dynamic patient-conditioning fields
+- arm: AC->T or TAC
+- regimen segment: AC, T, or TAC (only AC->T has segment switch)
+- current cycle number
+- day from C1D1
+- BSA
+- nodes positive (1-3 vs >=4) - stratification
+- HR+ status (any positive vs both negative) - stratification
+- HER2neu status (must be negative)
+- latest ANC / Plt / Hb / bilirubin / AST / ALT / ALK / creatinine
+- prior FN/infection event count (0/1/2)
+- prior G-CSF use flag
+- prior dose reduction flags per drug
+- accumulated treatment delay days
+- premedication compliance flag
+- on-cipro (TAC only or post-FN escalation)
+- LVEF baseline + latest
+
+End of LLM-ready protocol summary.

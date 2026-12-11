@@ -1,0 +1,1082 @@
+RP 56976-V-315 / BIG 2-98 PROTOCOL
+LLM-ready structured trial summary
+Source document: sanofi_xrp6976d-RP56976_PR_315_protocol_Redacted.pdf
+Protocol date: 1998-03-26
+Sponsor: Rhone-Poulenc Rorer Recherche et Developpement
+Study drug/project: Docetaxel (RP56976V-)
+Study title:
+An intergroup phase III trial to evaluate the activity of docetaxel, given either sequentially or in combination with doxorubicin, followed by CMF, in comparison to doxorubicin alone or in combination with cyclophosphamide, followed by CMF, in the adjuvant treatment of node-positive breast cancer patients.
+
+======================================================================
+1. HIGH-LEVEL TRIAL IDENTITY
+======================================================================
+
+Study identifiers
+- Protocol number: RP 56976-V-315
+- BIG study number: BIG 2-98
+- Disease setting: operable node-positive breast cancer, adjuvant therapy after definitive surgery
+- Study phase: phase III
+- Design: prospective, randomized, non-blinded, multicenter, international intergroup trial
+- Participating groups named in the protocol:
+  - BR.E.A.S.T. (coordinating group)
+  - ABCSG
+  - DBCG
+  - GEICAM
+  - IBCSG
+  - ICORG
+  - SBCG
+
+Core scientific question
+- Whether docetaxel improves outcomes in node-positive early breast cancer when added:
+  1) sequentially after doxorubicin and before CMF
+  2) in combination with doxorubicin before CMF
+- Whether sequential docetaxel strategy and combination docetaxel strategy differ from each other.
+
+Main comparison logic
+- Sequential comparison:
+  - Control: A1 = doxorubicin -> CMF
+  - Experimental: B = doxorubicin -> docetaxel -> CMF
+- Combination comparison:
+  - Control: A2 = doxorubicin + cyclophosphamide -> CMF
+  - Experimental: C = doxorubicin + docetaxel -> CMF
+- Additional pooled/secondary comparisons:
+  - (A1 + A2) vs (B + C)
+  - B vs C
+
+Abbreviations used by the protocol
+- A / ADM = doxorubicin
+- AC = doxorubicin + cyclophosphamide
+- T / TXT = docetaxel
+- AT = doxorubicin + docetaxel
+- CMF = cyclophosphamide + methotrexate + fluorouracil
+
+======================================================================
+2. BACKGROUND AND SCIENTIFIC RATIONALE
+======================================================================
+
+Breast cancer background
+- Breast cancer is a major cause of morbidity and mortality in women.
+- Surgery is the main local treatment in early breast cancer, but a large proportion of patients ultimately die of distant disease.
+- Adjuvant systemic therapy is intended to eradicate occult micrometastatic disease after primary surgery.
+
+Adjuvant systemic therapy rationale
+- Meta-analysis evidence cited in the protocol supports the efficacy of adjuvant chemotherapy in node-positive disease:
+  - about 30% reduction in odds of recurrence
+  - about 18% reduction in odds of death
+- Multiple chemotherapy regimens were already considered active and acceptable in the adjuvant setting:
+  - CMF
+  - anthracycline-containing regimens such as AC, CAF, FAC, AVCF, FEC, A -> CMF
+- Tamoxifen also had established benefit, especially in hormone receptor positive disease and more clearly in older patients; 5 years of tamoxifen was considered the recommended non-trial duration.
+
+Why docetaxel was considered promising
+- Docetaxel had high activity in metastatic breast cancer.
+- It also showed activity in anthracycline-resistant disease, suggesting partial non-cross-resistance with doxorubicin.
+- Early combination work suggested docetaxel + doxorubicin was one of the most active combinations.
+- Phase I combination data showed:
+  - hematologic toxicity, especially neutropenia/febrile neutropenia/infection, was the dose-limiting problem
+  - cardiac toxicity had not emerged as a major limiting issue at the evaluated doses
+  - recommended combination doses included docetaxel 75 mg/m^2 + doxorubicin 50 mg/m^2 q3 weeks without CSF
+- The protocol argues that docetaxel should be tested in the adjuvant setting because:
+  1) an active and feasible dose/schedule had been identified
+  2) activity was seen in anthracycline-resistant disease and liver metastases
+  3) combination with doxorubicin had not yet shown major cardiotoxicity when cumulative doxorubicin stayed <= 350 mg/m^2
+
+Why 4-arm design was used
+- The study explicitly wants to answer two conceptually different questions:
+  1) sequential incorporation of docetaxel
+  2) combination incorporation of docetaxel
+- Therefore two different controls are used:
+  - A1 as sequential control for B
+  - A2 as combination control for C
+- Pooling control arms and experimental arms also increases power to estimate the overall contribution of docetaxel.
+- Comparing B vs C addresses sequential mono-chemotherapy vs polychemotherapy / combination strategy.
+
+Pilot feasibility rationale for docetaxel-containing arms
+- A pilot study suggested the sequential and combination docetaxel regimens were feasible in the adjuvant setting.
+- Key pilot observations:
+  - delays and dose reductions occurred, often due to neutropenia
+  - neutropenic fever was common, especially in the AT combination arm
+  - no congestive heart failure or LVEF drops below normal were observed in the pilot
+- Because neutropenic fever was particularly frequent in the combination AT strategy, the phase III protocol added antibiotic prophylaxis for Arm C.
+
+======================================================================
+3. OBJECTIVES
+======================================================================
+
+Primary objectives
+1) Compare DFS for doxorubicin -> docetaxel -> CMF versus doxorubicin -> CMF in operable node-positive breast cancer.
+2) Compare DFS for doxorubicin + docetaxel -> CMF versus doxorubicin + cyclophosphamide -> CMF in operable node-positive breast cancer.
+
+Secondary objectives
+1) Compare pooled docetaxel-containing strategies (B + C) versus pooled controls (A1 + A2).
+2) Compare sequential docetaxel strategy (B) versus combination docetaxel strategy (C).
+3) Compare overall survival across treatment arms.
+4) Compare toxicity across treatment arms.
+5) Evaluate pathologic and molecular markers predictive of efficacy.
+6) Collect socioeconomic data to permit country-specific socioeconomic analyses if needed.
+
+======================================================================
+4. POPULATION, SAMPLE SIZE, AND TIMELINE
+======================================================================
+
+Sample size and allocation
+- Total planned sample size: 2200 patients
+- Planned distribution:
+  - Arm A1: 370
+  - Arm A2: 370
+  - Arm B: 730
+  - Arm C: 730
+
+Timeline
+- Enrollment start: April 1998
+- Enrollment stop: April 2001
+- Clinical follow-up: 10 years
+- Interim analysis: April 2003
+- Final analysis: November 2004
+- Follow-up analyses: 2007 and 2009
+- Note in protocol: final 5-year analysis may be delayed until 465 events are observed for each primary comparison.
+
+Treatment duration by arm
+- Arm A1: 7 cycles, ~24 weeks
+- Arm A2: 7 cycles, ~24 weeks
+- Arm B: 9 cycles, ~30 weeks
+- Arm C: 7 cycles, ~24 weeks
+
+Stratification factors at randomization
+- Participating center
+- Number of involved axillary lymph nodes:
+  - 1 to 3
+  - 4 or more
+- Age:
+  - < 50
+  - >= 50
+
+======================================================================
+5. ELIGIBILITY
+======================================================================
+
+Inclusion criteria (core)
+1) Written/witnessed informed consent before protocol-specific procedures.
+2) Histologically proven breast cancer.
+3) Definitive surgery with axillary lymph node dissection (not sampling) for operable breast cancer:
+   - clinical T1-3, N0-1, M0
+4) Histologically clear surgical margins for invasive carcinoma and DCIS.
+5) Invasive adenocarcinoma with at least one positive axillary node among at least eight resected lymph nodes.
+6) ER and PgR determination mandatory on the primary tumor; result needed by end of chemotherapy to decide hormonal therapy.
+7) Age 18 to 70 years.
+8) Karnofsky Performance Status >= 70%.
+9) Normal baseline cardiac function by LVEF (MUGA or echo), above institutional lower limit of normal.
+10) Laboratory criteria within 14 days before registration:
+   - neutrophils >= 2.0 x 10^9/L
+   - platelets >= 100 x 10^9/L
+   - hemoglobin >= 10 g/dL
+   - bilirubin <= 1 x upper normal limit
+   - ASAT and ALAT <= 1.5 x upper normal limit
+   - alkaline phosphatase <= 2.5 x upper normal limit
+   - creatinine <= 150 umol/L (1.5 mg/dL)
+   - if creatinine borderline, creatinine clearance >= 60 mL/min by Cockcroft formula
+11) Staging work-up within 3 months before registration:
+   - bilateral mammography
+   - chest X-ray and/or CT
+   - abdominal ultrasound and/or CT
+   - bone scan
+   - if bone scan positive, confirmatory X-ray/CT of hot spots required
+12) Interval from definitive surgery including axillary dissection to registration must be < 60 days.
+13) Patient must be accessible for treatment and follow-up at participating center.
+14) Negative pregnancy test within 7 days before registration for women of childbearing potential, plus adequate non-hormonal contraception.
+
+Additional pathology-related requirement
+- A representative primary tumor sample (blocks or slides) must be available/sent for central pathology review after randomization.
+
+Exclusion criteria (core)
+1) Prior systemic anti-cancer therapy for breast cancer.
+2) Prior radiotherapy for breast cancer.
+3) Pregnant or lactating.
+4) Locally advanced or metastatic breast cancer:
+   - clinical or pathological T4
+   - N2/N3 known advanced regional disease
+   - M1
+   - inoperable residual axillary nodal disease
+   - supraclavicular nodes
+5) Pre-existing motor or sensory neurotoxicity grade >= 2.
+6) Serious concurrent illness, including:
+   - congestive heart failure
+   - unstable angina
+   - myocardial infarction within 1 year
+   - uncontrolled hypertension
+   - high-risk uncontrolled arrhythmias
+   - major neurologic/psychiatric disorders preventing consent/compliance
+   - active uncontrolled infection
+   - active peptic ulcer
+   - unstable diabetes
+7) Other neoplasms except:
+   - curatively treated basal cell skin cancer
+   - adequately treated in situ cervical carcinoma
+8) Exclusion regarding other breast cancers:
+   - past ipsilateral invasive carcinoma
+   - past/current contralateral invasive carcinoma
+   - past/current contralateral DCIS
+   - ipsilateral DCIS or lobular carcinoma in situ is not exclusionary
+9) Chronic corticosteroids unless started > 6 months before study entry and low dose (<= 20 mg methylprednisolone equivalent).
+10) Hormone replacement therapy at study entry.
+11) Definite contraindication to corticosteroids.
+12) Concurrent experimental drugs or another trial with investigational non-marketed drug within 30 days.
+13) Concurrent anti-cancer therapy.
+14) Male patients.
+
+======================================================================
+6. TREATMENT ARMS
+======================================================================
+
+General treatment rules
+- First cycle must begin within 8 days after randomization.
+- Chemotherapy dosing is based on baseline body surface area (BSA) for all cycles.
+- If body weight decreases by >= 10% from baseline, BSA is recalculated.
+- If calculated BSA > 2.2 m^2, dosing is capped at BSA = 2.2 m^2.
+- Ideal body weight must not be used for BSA calculation.
+- Dose delay / reduction / discontinuation are planned for severe hematologic or non-hematologic toxicity.
+
+Arm A1: 4 A -> 3 CMF
+1) Doxorubicin
+- 75 mg/m^2 IV bolus day 1
+- every 21 days
+- 4 cycles
+- can also be infused over 15-20 min
+2) Then oral-CMF starting 21 days after last doxorubicin:
+- Cyclophosphamide 100 mg/m^2 orally days 1-14
+- Methotrexate 40 mg/m^2 IV bolus days 1 and 8
+- Fluorouracil 600 mg/m^2 IV bolus days 1 and 8
+- every 28 days
+- 3 cycles
+
+Arm A2: 4 AC -> 3 CMF
+1) AC x4 q21d:
+- Doxorubicin 60 mg/m^2 IV bolus day 1
+- Cyclophosphamide 600 mg/m^2 IV bolus day 1
+- every 21 days
+- 4 cycles
+2) Then oral-CMF starting 21 days after last AC:
+- Cyclophosphamide 100 mg/m^2 orally days 1-14
+- Methotrexate 40 mg/m^2 IV days 1 and 8
+- Fluorouracil 600 mg/m^2 IV days 1 and 8
+- every 28 days
+- 3 cycles
+
+Arm B: 3 A -> 3 T -> 3 CMF
+1) Doxorubicin
+- 75 mg/m^2 IV day 1
+- every 21 days
+- 3 cycles
+2) Then docetaxel starting 21 days later:
+- Docetaxel 100 mg/m^2 IV over 1 hour day 1
+- every 21 days
+- 3 cycles
+3) Then oral-CMF starting 21 days later:
+- Cyclophosphamide 100 mg/m^2 orally days 1-14
+- Methotrexate 40 mg/m^2 IV days 1 and 8
+- Fluorouracil 600 mg/m^2 IV days 1 and 8
+- every 28 days
+- 3 cycles
+
+Arm C: 4 AT -> 3 CMF
+1) AT x4 q21d:
+- Doxorubicin 50 mg/m^2 IV day 1
+- Docetaxel 75 mg/m^2 IV over 1 hour day 1, administered 1 hour after doxorubicin
+- every 21 days
+- 4 cycles
+2) Then oral-CMF starting 21 days after last AT:
+- Cyclophosphamide 100 mg/m^2 orally days 1-14
+- Methotrexate 40 mg/m^2 IV days 1 and 8
+- Fluorouracil 600 mg/m^2 IV days 1 and 8
+- every 28 days
+- 3 cycles
+
+Relative intensity / cumulative-dose comparison given by protocol
+- A1:
+  - duration 24 weeks
+  - doxorubicin dose intensity 25 mg/m^2/week
+  - cumulative doxorubicin 300 mg/m^2
+  - no docetaxel
+- B:
+  - duration 30 weeks
+  - doxorubicin dose intensity 25 mg/m^2/week
+  - cumulative doxorubicin 225 mg/m^2
+  - docetaxel dose intensity 33 mg/m^2/week
+  - cumulative docetaxel 300 mg/m^2
+- A2:
+  - duration 24 weeks
+  - doxorubicin dose intensity 20 mg/m^2/week
+  - cumulative doxorubicin 240 mg/m^2
+  - no docetaxel
+- C:
+  - duration 24 weeks
+  - doxorubicin dose intensity 17 mg/m^2/week
+  - cumulative doxorubicin 200 mg/m^2
+  - docetaxel dose intensity 25 mg/m^2/week
+  - cumulative docetaxel 300 mg/m^2
+- CMF planned dose intensity and cumulative dose were intended to be the same across all arms.
+
+Why oral CMF was used
+- The trial modifies Bonadonna-style sequential A -> CMF by replacing 8 cycles of IV CMF with 3 cycles of oral CMF.
+- Protocol rationale:
+  - reduces total treatment duration
+  - oral CMF has higher dose intensity
+  - increased cumulative dose with longer IV CMF may not be decisive beyond a threshold
+  - published evidence supported oral CMF activity
+
+Switch from oral to IV cyclophosphamide during CMF
+- Allowed if:
+  - at least one oral-CMF cycle has already been given
+  - clear poor tolerability and/or poor compliance to oral cyclophosphamide
+  - study data center is informed within 3 working days
+- Then IV-CMF uses:
+  - cyclophosphamide 600 mg/m^2 IV days 1 and 8 q28d
+  - methotrexate 40 mg/m^2 IV days 1 and 8 q28d
+  - fluorouracil 600 mg/m^2 IV days 1 and 8 q28d
+- Total number of CMF cycles remains fixed at 3, counting oral and IV CMF together.
+
+======================================================================
+7. POST-CHEMOTHERAPY TREATMENT
+======================================================================
+
+Tamoxifen
+- Applies to all arms if ER and/or PgR positive.
+- Dose: tamoxifen 20 mg orally daily
+- Duration: 5 years
+- Start: 4 to 5 weeks after day 1 of the last chemotherapy course
+- No replacement hormonal therapy or tamoxifen combination hormonal treatment allowed.
+
+Radiotherapy
+- Mandatory after breast-conserving surgery
+- Allowed after mastectomy according to center policy
+- Start: 4 to 6 weeks after day 1 of last chemotherapy course / after CMF
+- Concomitant CMF + radiotherapy is allowed but not recommended
+- Sequential delivery is recommended because severe radiodermatitis had occurred in pilot work
+- Fractionation (excluding boost): 4000-5000 cGy at 180-200 cGy/day, 5 days/week
+- Boost at investigator discretion
+
+Antitumor therapy restriction after chemotherapy
+- No further anti-tumor therapy is allowed after chemotherapy completion and before documented progression, except protocol-specified hormonotherapy and radiotherapy.
+- If other anti-tumor therapy is initiated before documented progression, the patient is considered a DFS failure at the date of starting new therapy.
+
+======================================================================
+8. PROPHYLACTIC / SUPPORTIVE REGIMENS
+======================================================================
+
+Steroid prophylaxis for docetaxel (Arms B and C only during docetaxel-containing treatment)
+Any one of the following equivalent steroids may be used:
+- Dexamethasone 8 mg IV/IM/oral
+- Methylprednisolone 40 mg IV/IM or 32 mg oral
+- Prednisone 50 mg IV/IM/oral
+- Prednisolone 50 mg IV/IM
+
+Six-dose timing schedule
+1) night before chemotherapy (-12 h)
+2) morning of chemotherapy (-3 h)
+3) 1 hour before docetaxel infusion (-1 h)
+4) night of chemotherapy (+12 h)
+5) morning after chemotherapy (+24 h)
+6) evening after chemotherapy (+36 h)
+
+Antibiotic prophylaxis
+- Arm C only during AT cycles:
+  - ciprofloxacin 500 mg orally twice daily
+  - from day 6 through day 12 inclusive of each AT cycle
+
+G-CSF / lenograstim rules
+- No primary prophylaxis from cycle 1 is allowed.
+- Lenograstim/Granocyte is introduced only for specified indications under toxicity rules.
+
+Antiemetics
+- Prophylactic anti-emetic treatment is recommended in all four arms.
+- Specific anti-emetic choice is left to investigator discretion.
+
+======================================================================
+9. EXPECTED TOXICITIES
+======================================================================
+
+Expected toxicities named by regimen
+- Doxorubicin:
+  nausea, vomiting, alopecia, myelosuppression, infection, neutropenic fever, hot flushes, fatigue, local reaction, anorexia, mucositis, serum biochemistry abnormalities, cardiotoxicity, diarrhea, amenorrhea
+- Doxorubicin + cyclophosphamide:
+  above plus hemorrhagic cystitis
+- Docetaxel:
+  nausea, vomiting, alopecia, myelosuppression, infection, neutropenic fever, fatigue, anorexia, mucositis, serum biochemistry abnormalities, diarrhea, myalgia, peripheral neurotoxicity, skin toxicity, nail changes, hypersensitivity reactions, fluid retention syndrome, local reactions
+- Doxorubicin + docetaxel:
+  combined spectrum including cardiotoxicity, peripheral neurotoxicity, skin toxicity, nail changes, fluid retention, amenorrhea, hemorrhagic cystitis
+- CMF:
+  nausea, vomiting, alopecia, myelosuppression, infection, neutropenic fever, hot flushes, fatigue, local reaction, anorexia, mucositis, serum biochemistry abnormalities, diarrhea, amenorrhea, hemorrhagic cystitis
+
+General toxicity rule
+- Toxicities are graded using NCI Common Toxicity Criteria.
+- Dose adjustments are based on the system showing the greatest degree of toxicity.
+- If several toxicities create conflicting recommendations, the maximum dose reduction recommended should be followed.
+- Dose reduction or lenograstim use is applied only to the specific drug or combination that caused the toxicity.
+- There is no dose reduction or lenograstim for uncomplicated nadir neutropenia, leucopenia, or thrombocytopenia.
+
+======================================================================
+10. TREATMENT MODIFICATIONS: HEMATOLOGIC TOXICITY
+======================================================================
+
+10.1 Day-1 neutropenia before chemotherapy
+Condition
+- ANC < 1.5 x 10^9/L on day chemotherapy is due
+
+Actions for doxorubicin/docetaxel/AT/AC and CMF day 1
+- Delay until ANC >= 1.5 x 10^9/L
+- Repeat CBC 3 times per week until ANC recovers
+- If delay > 7 days:
+  - next cycles with lenograstim 150 microg/m^2 SC
+  - days 4-12 inclusive for doxorubicin- or docetaxel-containing regimens
+  - days 16-22 for CMF
+- If ANC < 1.5 still occurs on day 1 despite lenograstim:
+  - subsequent cycles at reduced doses plus lenograstim
+- If no recovery by day 35:
+  - patient goes off chemotherapy
+
+10.2 Day-8 neutropenia during CMF
+Condition
+- ANC < 1.0 x 10^9/L on day 8
+
+Actions
+- Do not deliver day-8 methotrexate/fluorouracil
+- Stop oral cyclophosphamide for that cycle
+- Next cycles at reduced doses
+- If day 8 remains infeasible despite dose reduction:
+  - delete day 8
+  - switch to full IV CMF (600/40/600) on day 1 every 3 weeks
+
+10.3 Febrile neutropenia or severe infection during previous cycle
+Definition used in protocol
+- ANC < 0.5 x 10^9/L + oral temperature > 38 C + IV antibiotics and/or hospitalization
+  OR
+- grade 3-4 infective episode during previous cycle
+
+For doxorubicin/docetaxel-containing regimens
+- Next cycles with lenograstim (150 microg/m^2 days 4-12)
+- If event recurs despite lenograstim:
+  - subsequent cycles at reduced doses plus lenograstim
+
+For CMF
+If event occurred before day 8:
+- do not deliver day-8 methotrexate/fluorouracil
+- stop oral cyclophosphamide for that cycle
+- next cycles at reduced doses
+- if recurs despite dose reduction:
+  - delete day 8 and give full IV CMF day 1 every 3 weeks
+
+If event occurred after day 8:
+- stop oral cyclophosphamide for that cycle
+- next cycles at reduced doses
+- if recurs despite dose reduction:
+  - delete day 8 and give full IV CMF day 1 every 3 weeks
+
+Special Arm C note
+- If neutropenic fever occurs in Arm C despite prophylactic ciprofloxacin, later AT cycles should be given with both prophylactic antibiotics and lenograstim.
+
+10.4 Thrombocytopenia
+Day 1
+- If platelets < 100 x 10^9/L:
+  - delay until platelets >= 100 x 10^9/L
+  - next cycles at reduced doses if delay > 7 days
+
+Day 8 CMF
+- If platelets < 100 x 10^9/L:
+  - do not deliver day 8
+  - stop oral cyclophosphamide for that cycle
+  - next cycles at reduced doses
+
+10.5 Anemia
+- RBC transfusion
+- No dose reduction
+
+======================================================================
+11. TREATMENT MODIFICATIONS: NON-HEMATOLOGIC TOXICITY
+======================================================================
+
+11.1 Nausea/vomiting
+- If grade 4 despite adequate preventive/curative medication:
+  - subsequent cycles of the responsible drug or drug combination are dose-reduced according to Table 3
+  - protocol recommends discussing the case with the Brussels operational office before dose reduction
+
+11.2 Diarrhea / mucositis
+- If grade 3 despite adequate preventive/curative medication:
+  - subsequent cycles dose-reduced according to Table 3
+- If grade 4 mucositis or diarrhea:
+  - stop treatment
+
+11.3 Cutaneous reactions
+- If grade 3 persists at recycle time:
+  - delay next cycle until grade <= 1
+  - then subsequent cycles dose-reduced according to Table 3
+- If grade 3 occurs between cycles but has recovered by recycling:
+  - subsequent cycles dose-reduced according to Table 3
+- Grade 4 skin reactions:
+  - stop treatment
+- Nail changes alone do not motivate dose modification
+
+11.4 Peripheral neuropathy
+- Grade 2:
+  - reduce dose of docetaxel or docetaxel-containing combinations according to Table 3
+- Grade 3-4:
+  - stop treatment
+
+11.5 Hypersensitivity / anaphylactoid reactions with docetaxel
+During first two infusions
+- Infuse drop by drop for first 5 minutes
+- Monitor symptoms and, when possible, blood pressure/heart rate
+- Resuscitation equipment and drugs must be immediately available
+
+Mild symptoms
+- localized pruritus / flushing / rash
+- may slow infusion until symptoms recover, then complete at planned rate
+- subsequent cycles: same premedication as protocol
+
+Moderate symptoms
+- generalized pruritus/flushing/rash/dyspnea/hypotension with systolic BP > 80 mmHg
+- stop docetaxel infusion
+- give IV dexamethasone 10 mg (or equivalent) and IV diphenhydramine 50 mg (or equivalent)
+- resume after recovery
+- subsequent cycles:
+  - add IV dexamethasone 20 mg + IV diphenhydramine 50 mg 1 hour pre-infusion
+  - in addition to standard prophylaxis
+
+Severe symptoms
+- bronchospasm, generalized urticaria, hypotension with systolic BP <= 80 mmHg, angioedema
+- stop infusion
+- treat with IV dexamethasone 10 mg (or equivalent), IV diphenhydramine 50 mg (or equivalent), add epinephrine if needed
+- if possible, resume within 3 hours after recovery or reinfuse within 72 hours with intensified premedication
+- subsequent cycles intensified steroid + diphenhydramine premedication
+- if severe reaction recurs:
+  - patient goes off chemotherapy
+
+Anaphylaxis (NCI grade 4 reaction)
+- no further study drug therapy
+
+11.6 Fluid retention
+- No planned dose reduction
+- Weight should be followed closely
+- Start curative treatment when fluid retention signs/symptoms appear, including unexplained weight gain >= grade 1
+- Recommended initial treatment:
+  - furosemide 20 mg orally once daily
+- If insufficient:
+  - increase to 40 mg
+  - may add metolazone plus potassium/magnesium supplementation
+- Severe fluid retention should generally lead to chemotherapy discontinuation
+- If uncertain whether effusion is disease-related or treatment-related, treatment can continue until other progression evidence appears
+
+11.7 Cardiotoxicity
+- Baseline LVEF mandatory
+- No routine serial LVEF planned; further LVEF as clinically indicated
+- Investigate symptoms/signs suggestive of CHF
+- Patient goes off chemotherapy for:
+  - congestive heart failure
+  - functional criteria for cardiotoxicity
+  - confirmed significant LVEF decrease by Schwartz criteria
+- Before stopping, repeat LVEF after 4-7 days to confirm drop
+- If LVEF decreases by 10% and below lower normal limit during study:
+  - repeat every 6 months for first year
+  - then yearly until end of follow-up or clinically indicated
+
+11.8 Bilirubin and liver function abnormalities
+Bilirubin
+- If bilirubin abnormal at retreatment:
+  - delay next cycle up to 2 weeks
+  - if no recovery: stop chemotherapy
+
+ASAT/ALAT/alkaline phosphatase-based rules in absence of relapse
+- If ASAT/ALAT <= 1.5x UNL and alkaline phosphatase <= 5x UNL:
+  - no dose modification
+- If ASAT/ALAT > 1.5x UNL and <= 5x UNL and alkaline phosphatase <= 3.5x UNL:
+  - docetaxel dose reduction per Table 3
+  - no doxorubicin or CMF modification
+- If > 3.5x UNL or > 5x UNL thresholds exceeded:
+  - docetaxel: delay up to 2 weeks, if no recovery stop chemotherapy
+  - doxorubicin: reduce per Table 3
+  - CMF: do not administer methotrexate
+
+11.9 Extravasation (doxorubicin)
+- stop infusion immediately
+- do not remove needle/cannula
+- aspirate infiltrated drug
+- ice 15-20 min every 4-6 hours for first 72 hours
+- paint skin with 100% DMSO 4 times daily for 2 weeks (or hyaluronidase)
+- observe closely for possible surgical excision/skin graft need
+
+11.10 Other toxic effects
+- For >= grade 3 toxicities:
+  - delay chemotherapy until resolution to <= grade 1
+  - then reinstitute if medically appropriate
+  - dose reduction to be discussed with investigator and Brussels office
+
+======================================================================
+12. PROTOCOL DOSE REDUCTION TABLE (TABLE 3)
+======================================================================
+
+If bone-marrow toxicity persists despite lenograstim support and/or severe non-hematologic toxicity, reduce to:
+
+Arm A1 (doxorubicin alone)
+- doxorubicin 60 mg/m^2 day 1
+
+Arm A2 (AC)
+- doxorubicin 48 mg/m^2 day 1
+- cyclophosphamide 480 mg/m^2 IV day 1
+
+Arm B (docetaxel)
+- docetaxel 75 mg/m^2 day 1
+
+Arm C (AT)
+- doxorubicin 40 mg/m^2 day 1
+- docetaxel 60 mg/m^2 day 1
+
+CMF oral
+- cyclophosphamide 80 mg/m^2 orally days 1-14
+- methotrexate 32 mg/m^2 IV days 1 and 8
+- fluorouracil 480 mg/m^2 IV days 1 and 8
+
+CMF IV
+- cyclophosphamide 480 mg/m^2 IV days 1 and 8
+- methotrexate 32 mg/m^2 IV days 1 and 8
+- fluorouracil 480 mg/m^2 IV days 1 and 8
+
+Important rule
+- Dose reduction is applied only to the specific drug or combination that caused the toxicity.
+Examples given by protocol
+- Arm A1: grade 3 stomatitis after 2nd doxorubicin cycle -> reduce 3rd and 4th doxorubicin cycles, CMF stays full dose
+- Arm C: grade 3 stomatitis after 4th AT cycle -> first CMF cycle can still be full dose
+
+======================================================================
+13. TAMOXIFEN / CIPROFLOXACIN / LENOGRASTIM MODIFICATIONS
+======================================================================
+
+Tamoxifen toxicity
+- If tamoxifen side effects are judged incompatible with continuation:
+  - hormonal therapy is definitively stopped
+
+Ciprofloxacin toxicity
+- If prophylactic ciprofloxacin side effects in Arm C are judged incompatible with continuation:
+  - ciprofloxacin is definitively stopped
+  - another antibiotic should be implemented
+
+Lenograstim toxicity
+- Bone pain is expected at specific sites (especially dorso-lumbar spine and sternum)
+- NSAIDs are recommended
+- If refractory, discontinuation of lenograstim may be considered
+
+======================================================================
+14. CONCOMITANT TREATMENTS
+======================================================================
+
+Allowed
+1) G-CSF in specified neutropenia/infection/delay settings
+2) Antiemetics
+3) Antiallergic measures
+4) Antibiotics:
+   - curative IV/oral for febrile neutropenia or documented infection
+   - prophylactic ciprofloxacin in Arm C
+
+Not allowed
+1) Other investigational drugs or anti-cancer treatment while on study (until relapse or up to 10 years)
+2) Corticosteroids except:
+   - protocol premedication
+   - anti-emetic use
+   - acute hypersensitivity treatment
+3) Bisphosphonates during active chemotherapy; later only for strong non-oncologic indications
+4) Amifostine and cardioprotectors
+
+======================================================================
+15. EVALUATION SCHEDULE
+======================================================================
+
+Prestudy / screening
+Within 14 days before registration unless otherwise noted:
+- informed consent before entry
+- history and physical exam
+  - diagnosis details
+  - prior breast surgery/biopsies
+  - date of last menses
+  - receptor status
+  - general medical/cardiac history and cardiac risk factors
+  - allergy, concurrent illness
+  - concomitant medications and indication
+  - prior hormone replacement therapy
+  - prior hysterectomy/oophorectomy
+  - height, weight, Karnofsky
+- hematology:
+  - hemoglobin, WBC, neutrophils, platelets
+- biochemistry:
+  - alkaline phosphatase, ASAT, ALAT, bilirubin
+  - creatinine and creatinine clearance if indicated
+  - FSH/LH only in selected hysterectomy/oophorectomy situations
+- pregnancy test within 7 days if applicable
+Within 3 months before registration:
+- bilateral mammography
+- chest X-ray
+- abdominal ultrasound and/or CT
+- bone scan with confirmatory studies if positive
+- ECG
+- LVEF (MUGA or echo)
+- socioeconomic data within 14 days
+- other investigations as clinically indicated
+
+During chemotherapy
+Typically day 1 or day -1 of each cycle:
+- history/physical exam
+- weight
+- Karnofsky
+- hematology before each cycle and also day 8 during CMF
+- biochemistry within 3 days prior to each cycle
+- ECG/LVEF/other as clinically indicated
+- AE recording and drug-related amenorrhea
+- socioeconomic data
+- serious AEs reported within 24 hours anytime
+
+End of chemotherapy
+4 to 6 weeks after day 1 of last chemotherapy cycle:
+- side effects including amenorrhea
+- socioeconomic data
+- physical exam
+- hematology + liver function tests
+- further imaging only if signs/symptoms suggest recurrence
+
+Follow-up after chemotherapy
+- First follow-up starts 9 months after randomization in all 4 arms
+- First 2 years:
+  - every 3 months: physical exam + history
+  - every 6 months: hematology + liver function in addition
+  - every 12 months: gynecological assessment, mammography, chest X-ray in addition
+- Years 3 to 5:
+  - every 6 months: physical exam, history, hematology, liver function
+  - every 12 months: gynecological assessment, mammography, chest X-ray
+- After year 5:
+  - every 12 months: gynecological assessment, mammography, physical exam, history, hematology, liver function
+- Other diagnostic tests only when recurrence is suspected by symptoms/signs/labs
+- Follow-up history includes persistent side effects, date of last menses, amenorrhea
+
+Dropouts
+- Reason for discontinuation must be documented in CRF.
+
+======================================================================
+16. SAFETY AND EFFICACY VARIABLES
+======================================================================
+
+Clinical safety
+- Malignant and non-malignant history
+- hypersensitivity/cardiac history
+- full clinical exam
+- height, weight, residual toxicity, Karnofsky
+- ECG and LVEF
+- chest X-ray
+- regular AE assessment by NCI-CTC
+- non-NCI-CTC events graded:
+  1 mild
+  2 moderate
+  3 severe
+  4 life-threatening
+
+Laboratory safety
+- WBC, neutrophils, platelets, hemoglobin
+- bilirubin, alkaline phosphatase, SGOT/ASAT, SGPT/ALAT, creatinine, creatinine clearance
+- pregnancy test if applicable
+
+Follow-up safety after chemotherapy
+- one month after last infusion and then until study end to document ongoing toxicity outcome
+- follow-up documents DFS, survival, further therapy, late side effects
+
+Objective relapse definitions
+- local relapse
+- regional relapse
+- distant relapse
+- protocol defines examples and proof rules
+- solitary lesions generally require histology/cytology if feasible
+- multiple clear radiologic lesions can be accepted without pathology in some settings
+- contralateral breast malignancy must be biopsied if possible and material sent centrally
+
+Other non-progression circumstances
+- 10% or more decrease in baseline Karnofsky alone is not relapse but should trigger evaluation
+- single new bone scan lesion without destructive change is not relapse by itself
+- serum markers such as CEA or CA15-3 alone do not constitute relapse without objective evidence
+
+Second primary cancer
+- defined broadly, with explicit exclusions such as non-melanoma skin cancer, cervical in situ, LCIS/DCIS, certain ipsilateral breast scenarios
+
+Primary endpoint
+- DFS after 5 years of follow-up for A1 vs B and A2 vs C
+
+DFS definition
+- time from randomization to first of:
+  - local relapse
+  - regional relapse
+  - distant relapse
+  - second primary cancer
+  - death from any cause
+
+OS definition
+- time from randomization to death from any cause
+
+Populations for analysis
+- registered = reported but not randomized / ineligible before randomization
+- entered = randomized
+- eligible = randomized and no post-randomization exclusion criteria found
+
+Primary efficacy analysis population
+- intention-to-treat = all randomized patients analyzed by allocated treatment
+- DFS and OS on ITT
+- additional DFS analysis on eligible population
+
+Safety analysis population
+- all patients receiving at least one course of therapy
+
+Statistical methods
+- Kaplan-Meier for DFS and OS
+- stratified log-rank test for group comparisons
+- two-sided tests
+- Simon method for median survival confidence intervals
+- Cox regression for adjustment using prognostic factors such as:
+  - nodal burden
+  - age
+  - surgery type
+  - histopathology
+  - ER/PR
+  - tumor size
+  - pathology markers
+  - local radiotherapy
+  - hormonal therapy
+  - other significant covariates
+
+Power / sample size logic
+- Control DFS at 5 years assumed ~50%
+- Clinically meaningful improvement defined as +10% absolute DFS at 5 years
+- B vs A1 and C vs A2 each powered at 90% with two-tailed log-rank test
+- B+C vs A1+A2 powered at 99% with significance 0.025
+- B vs C powered at >=80% to detect absolute 8% DFS difference at 5 years using significance 0.025
+
+Interim / long-term analyses
+- One interim efficacy analysis 3 years after recruitment of 50% of patients, using O'Brien/Fleming style boundary with significance 0.001
+- Two confirmatory follow-up analyses at 8 and 10 years to update DFS/OS
+
+Safety statistics
+- Adverse events compared with two-tailed Cochran Mantel Haenszel test
+- p-values treated mainly as flagging devices because of multiple testing
+
+======================================================================
+17. ADVERSE EVENTS / SAE REPORTING
+======================================================================
+
+Adverse event definition
+- Any symptom, sign, illness, or experience developing or worsening during the study
+- includes intercurrent illness or injury
+- includes abnormal diagnostic/lab findings if clinically significant, causes withdrawal, associated with SAE, or symptomatic
+
+Serious adverse event definition
+Serious if:
+- fatal
+- life-threatening
+- requires/prolongs hospitalization
+- results in persistent/significant disability/incapacity
+- congenital anomaly/birth defect
+- important medical event
+
+Protocol-specific SAE reporting rules
+- All SAEs during chemotherapy or within 30 days after the last chemotherapy infusion must be reported
+- Any late SAE possibly or probably related to study chemotherapy should also be reported similarly
+- Congestive heart failure is always treated as a protocol-defined SAE during chemotherapy or follow-up regardless of attribution
+
+Recording/reporting
+- Investigators must actively elicit and record AEs at each contact
+- Serious AE form required for SAEs
+- All SAEs during study period must be reported to RPR within 24 hours or next working day by telephone/fax, and in writing within 2 working days
+- IBCSG centers also report to IBCSG coordinating center
+- Updated significant information on ongoing SAEs must be provided promptly
+
+Subject removal due to AE
+- Investigator may withdraw patient at any time because of AE
+- overdose-related events should be cross-checked with investigator brochure
+- withdrawal details must be fully documented
+
+Death reporting
+- Any death during chemotherapy or within 30 days after last infusion must be reported within 24 hours regardless of relation
+- Deaths during later follow-up reported as SAE if possibly related to study drug(s)
+- All deaths recorded in CRF regardless of cause
+- Cause of death categorized:
+  - cancer-related
+  - treatment-related
+  - unrelated to cancer and treatment
+- autopsy reports should be collected whenever possible
+
+======================================================================
+18. STUDY MEDICATION / HANDLING
+======================================================================
+
+Supply
+- Taxotere and Granocyte supplied free by sponsor
+- prophylactic ciprofloxacin for Arm C reimbursed
+
+Administration highlights
+- Docetaxel:
+  - one-hour IV infusion
+  - peristaltic infusion pump recommended
+  - first two infusions: drop by drop for first 5 minutes to reduce hypersensitivity risk
+- Doxorubicin / cyclophosphamide / methotrexate / fluorouracil:
+  - per package instructions
+
+Storage/accountability
+- study drug stored in locked appropriate room
+- detailed accountability required
+- vial labels/tear-off labels for Taxotere and Granocyte recorded in CRF
+- exact date/time of administration and interruptions/resumptions must be documented
+
+======================================================================
+19. PATHOLOGY / TISSUE-BANK / BIOLOGY COMPONENT
+======================================================================
+
+Central pathology review
+- Tumor material is an eligibility-related requirement for the trial process.
+- Representative primary tumor sample (blocks or slides) must be made available and sent for central review.
+- Every center should identify a responsible pathologist.
+- Local pathology responsibilities include:
+  - diagnosis/classification/grading of primary tumor
+  - documentation of tumor size, margins, number of examined nodes, number of involved nodes
+  - review of local/regional spread
+
+Biological study rationale
+- Build a well-documented tissue bank in this high-risk node-positive population.
+- Use the trial to study markers of response/resistance, especially for docetaxel.
+- Protocol specifically highlights six markers:
+  - PgP
+  - MRP
+  - p53
+  - BCL2
+  - BAX
+  - c-erbB-2
+- Additional biological proposals can be considered by a biological study committee.
+
+======================================================================
+20. ADMINISTRATIVE / ETHICS / DATA GOVERNANCE
+======================================================================
+
+Administrative aspects
+- Monitoring according to GCP
+- possible sponsor audit/inspection
+- patient allocation number assigned at registration
+- CRFs must be completed legibly and source-verifiable
+- investigators retain records at least 15 years
+- direct access to source data for monitoring/auditing/regulatory inspection required
+
+Ethics
+- informed consent mandatory
+- IRB/ethics committee approval required
+- study to be performed according to Declaration of Helsinki
+- investigator must report serious/life-threatening events and deaths to ethics bodies according to local requirements
+
+======================================================================
+21. LLM-READY FACT SHEET (SHORT FORM)
+======================================================================
+
+Trial name
+- BIG 2-98 / RP 56976-V-315
+
+Disease
+- Operable node-positive breast cancer after surgery
+
+Question
+- Does adding docetaxel, sequentially or in combination with doxorubicin, improve DFS/OS compared with anthracycline-based controls followed by CMF?
+
+Arms
+- A1: 4 doxorubicin -> 3 CMF
+- A2: 4 AC -> 3 CMF
+- B: 3 doxorubicin -> 3 docetaxel -> 3 CMF
+- C: 4 doxorubicin + docetaxel -> 3 CMF
+
+Key doses
+- A1 doxorubicin 75 q21 x4
+- A2 doxorubicin 60 + cyclophosphamide 600 q21 x4
+- B docetaxel 100 q21 x3 after doxorubicin 75 q21 x3
+- C docetaxel 75 + doxorubicin 50 q21 x4
+- CMF in all arms after anthracycline/docetaxel backbone:
+  - cyclophosphamide 100 orally days 1-14
+  - methotrexate 40 IV days 1 and 8
+  - fluorouracil 600 IV days 1 and 8
+  - q28 x3
+
+Supportive care
+- B/C: 6-dose steroid prophylaxis around each docetaxel cycle
+- C only: ciprofloxacin 500 mg BID days 6-12 of each AT cycle
+- no primary prophylactic G-CSF from cycle 1
+- anti-emetics recommended in all arms
+
+Dose modification triggers
+- Day-1 ANC < 1.5: delay; if >7-day delay, use lenograstim; if persists despite lenograstim, dose reduce
+- CMF day-8 ANC < 1.0: omit day-8 drugs and stop oral cyclophosphamide that cycle; next cycles reduced; may convert to IV CMF day 1 q3w
+- Febrile neutropenia: add lenograstim; if recurs, reduce doses
+- Platelets <100 on day 1 or CMF day 8: delay/omit and reduce next cycles
+- Grade-4 nausea/vomiting: reduce responsible regimen
+- Grade-3 diarrhea/mucositis: reduce; grade-4: stop
+- Grade-2 neuropathy: reduce taxotere regimen; grade-3/4: stop
+- Severe recurrent hypersensitivity: stop docetaxel
+- Severe fluid retention: generally discontinue chemotherapy
+- Confirmed cardiotoxicity/CHF: stop chemotherapy
+- Bilirubin/liver dysfunction: delay/reduce/withhold depending on pattern
+- If multiple toxicities conflict: follow the maximum recommended dose reduction
+
+Hormonal therapy
+- Tamoxifen 20 mg/day for 5 years if ER and/or PgR positive
+- start 4-5 weeks after day 1 of the last chemotherapy course
+
+Radiotherapy
+- mandatory after breast-conserving surgery
+- allowed after mastectomy depending on center policy
+- start 4-6 weeks after day 1 of final chemotherapy
+- concomitant CMF + RT allowed but not recommended
+
+Endpoints
+- primary: DFS
+- secondary: pooled DFS comparisons, B vs C, OS, toxicity, biomarkers, socioeconomic analyses
+
+DFS definition
+- randomization to relapse, second primary cancer, or death from any cause
+
+OS definition
+- randomization to death from any cause
+
+Follow-up
+- first follow-up starts 9 months after randomization
+- q3 months for first 2 years
+- q6 months for years 3-5
+- yearly after year 5
+
+======================================================================
+22. HOW TO FEED THIS INTO AN LLM
+======================================================================
+
+Recommended protocol-conditioning fields
+- protocol_id
+- disease_setting
+- eligibility_summary
+- arm_definitions
+- per-arm cycle structure
+- per-arm regimen doses
+- supportive care rules
+- dose delay rules
+- dose reduction table
+- AE/hematologic decision rules
+- radiotherapy rules
+- tamoxifen rules
+- follow-up schedule
+- endpoint definitions
+
+Recommended dynamic patient-conditioning fields to combine with this protocol
+- treatment_arm
+- current visit name / cycle number
+- day from randomization
+- baseline BSA and current weight change
+- latest ANC / platelets / bilirubin / AST / ALT / ALP / creatinine
+- whether febrile neutropenia occurred in prior cycle
+- whether lenograstim already introduced
+- whether patient is in docetaxel-containing phase
+- whether patient is in CMF day-1 or CMF day-8 decision point
+- ER/PgR status
+- surgery type and radiotherapy indication
+- whether Arm C prophylactic ciprofloxacin applies
+
+End of LLM-ready protocol summary.

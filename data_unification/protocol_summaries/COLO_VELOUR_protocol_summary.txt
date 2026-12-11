@@ -1,0 +1,300 @@
+EFC10262 / VELOUR PROTOCOL
+LLM-ready structured trial summary
+Source document: Sanofi_AVE0005_EFC10262_protocol.pdf (Amended Protocol 6, 21-Oct-2011)
+Compound: AFLIBERCEPT (AVE0005, VEGF Trap)
+Sponsor: sanofi-aventis (with Regeneron as co-developer)
+Trial registry: NCT00561470; EudraCT 2007-000820-42; IND 9948
+Study title:
+A Multinational, Randomized, Double-blind Study, Comparing the Efficacy of Aflibercept Once Every 2 Weeks versus Placebo in Patients with Metastatic Colorectal Cancer (MCRC) Treated with Irinotecan/5-FU Combination (FOLFIRI) after failure of an oxaliplatin based regimen.
+
+DATA-AVAILABILITY NOTE (added by data team)
+- Project Data Sphere shared only the PLACEBO + FOLFIRI control arm.
+- 610 patients all coded ARMCD = "PLACEBO" with ARM = "Placebo + FOLFIRI regimen".
+- The aflibercept + FOLFIRI experimental arm patients are NOT in our dataset.
+- Paper text must NOT phrase results as "evaluated on aflibercept patients".
+
+======================================================================
+1. HIGH-LEVEL TRIAL IDENTITY
+======================================================================
+Study identifiers
+- Sponsor protocol number: EFC10262
+- Compound code: AVE0005 / aflibercept (ziv-aflibercept; VEGF Trap)
+- Study name: VELOUR
+- Phase: III
+- Design: prospective, multicenter, multinational, randomized 1:1, double-blind, parallel-arm
+- Disease setting: metastatic colorectal cancer (MCRC), 2nd-line, post-oxaliplatin failure
+
+Core scientific question
+- Does aflibercept added to FOLFIRI improve OS vs placebo+FOLFIRI in MCRC patients who progressed on or after oxaliplatin-based chemo?
+
+======================================================================
+2. ARMS
+======================================================================
+Arm A (control, IN OUR DATASET, n=610)
+- Placebo IV over 1 hour Day 1
+- + FOLFIRI Day 1: dl-LV 400 mg/m^2 over 2 h IV; irinotecan 180 mg/m^2 over 90 min IV (Y-connector); bolus 5-FU 400 mg/m^2; continuous 5-FU 2400 mg/m^2 over 46 h
+- Cycle: every 2 weeks
+- Treat until disease progression, unacceptable toxicity, or patient refusal
+
+Arm B (experimental, NOT IN OUR DATASET)
+- Aflibercept 4 mg/kg IV over 1 hour Day 1
+- + same FOLFIRI regimen
+- Same q2w cycle and stop rules
+
+BSA cap
+- If BSA > 2.0 m^2, irinotecan and 5-FU dosed at BSA capped at 2.0 m^2
+
+Decoupling rule
+- If FOLFIRI permanently discontinued, aflibercept/placebo can continue alone until PD/toxicity/refusal
+- Reverse also allowed: if aflibercept/placebo discontinued, FOLFIRI continues
+- End of study treatment = date of last dose of whichever drug was the last to stop
+
+Randomization
+- IVRS-based 1:1, permuted-block
+- Stratified by: prior bevacizumab (Y/N), ECOG PS (0/1/2)
+- Treatment must begin within 3 days of randomization
+
+======================================================================
+3. ELIGIBILITY (KEY)
+======================================================================
+Inclusion (core)
+1) Histologically/cytologically proven adenocarcinoma of colon or rectum
+2) Metastatic disease, not amenable to potentially curative treatment (inoperable)
+3) Measurable or non-measurable disease (RECIST)
+4) Exactly ONE prior chemotherapy regimen for metastatic disease, AND that regimen contained oxaliplatin AND patient progressed during/after it (relapse within 6 months of oxaliplatin adjuvant chemotherapy completion is also eligible)
+
+Exclusion (core, methodology-related)
+- Prior irinotecan
+- < 28 days since prior radiotherapy/surgery/chemo (< 42 days since major surgery)
+- AEs grade > 1 from prior anti-cancer therapy at randomization (except alopecia / peripheral sensory neuropathy / specific listed exclusions)
+- Age < 18 or ECOG PS > 2
+- Brain metastases / leptomeningeal disease / uncontrolled spinal cord compression
+- Other prior malignancy unless disease-free > 5 years (basal/squamous cell skin, in-situ cervix allowed)
+- Concurrent investigational drug
+
+Exclusion (cardiovascular)
+- MI / unstable angina / CABG / NYHA III-IV CHF / stroke or TIA within 6 months
+- Grade 3-4 GI bleed / treatment-resistant peptic ulcer / erosive esophagitis or gastritis / IBD / diverticulitis / PE / uncontrolled thromboembolic event within 3 months
+- DVT within 4 weeks
+- Known AIDS / HIV requiring antiretroviral
+
+Exclusion (aflibercept-related)
+- UPCR > 1 OR proteinuria > 500 mg/24-h
+- Serum creatinine > 1.5x ULN; or 1.0-1.5x ULN with CrCl < 60 mL/min
+- Uncontrolled hypertension: BP > 150/100 OR systolic > 180 if diastolic < 90 (sustained on >= 2 separate days within 3 months)
+- Unstable warfarin dose / out-of-range INR (>3) within 4 weeks
+- Bleeding diathesis / coagulopathy (INR > 1.5 without VKA) / non-healing wound
+
+Exclusion (FOLFIRI-related)
+- DPD deficiency
+- ANC < 1.5e9/L; platelets < 100e9/L; Hb < 9 g/dL
+- Bilirubin > 1.5x ULN
+- Transaminases > 3x ULN (5x if liver mets)
+- Alkaline phosphatase > 3x ULN (5x if liver mets)
+- Predisposing colonic / small bowel disorders, > 3 loose stools/day at baseline
+- Prior chronic enteropathy / IBD / chronic diarrhea / unresolved bowel obstruction / extensive small intestine resection with chronic diarrhea
+- Anaphylaxis / intolerance to atropine sulphate / loperamide / standard FOLFIRI antiemetics
+- Concomitant CYP3A4 inducer anticonvulsivants (phenytoin, phenobarbital, carbamazepine) unless discontinued > 7 days
+- Gilbert's syndrome
+
+======================================================================
+4. CYCLE STRUCTURE
+======================================================================
+Cycle length: 14 days (every 2 weeks)
+No fixed maximum cycle count - treat until PD / toxicity / refusal
+Maximum delay: 2 weeks per cycle
+
+Dose order on Day 1
+- Aflibercept/placebo first (over 1 h IV)
+- Immediately followed by FOLFIRI
+
+Premedication
+- Atropine sulphate prior to irinotecan (per FOLFIRI standard)
+- Standard antiemetics (5-HT3 antagonist + dexamethasone)
+- Loperamide PRN for diarrhea
+- (No specific aflibercept/placebo premedication required)
+
+Prophylactic G-CSF
+- Per investigator at first grade >= 3 neutropenia event
+- Prophylactic G-CSF in subsequent cycles after first grade 3-4 neutropenia event
+
+======================================================================
+5. DOSE MODIFICATION RULES (CORE FOR AGENT CHECK + REVISE)
+======================================================================
+General rules
+- Adjust based on WORST grade toxicity in prior cycle
+- Conflicting recommendations: most conservative (most-severe-toxicity rule) wins
+- No intra-patient re-escalation once dose reduced
+- Resume next cycle only after recovery: ANC >= 1.5e9/L AND platelets >= 75e9/L AND other toxicities <= grade 1 (alopecia exempt)
+- Maximum delay: 2 weeks
+- Aflibercept/placebo: only ONE dose reduction permitted; > 1 reduction => off study drug
+- FOLFIRI: max 2 dose reductions; > 2 reductions => off chemo
+
+Dose levels
+Aflibercept/placebo: 4 mg/kg -> level-1: 2 mg/kg
+FOLFIRI:
+- Irinotecan: 180 -> 150 -> 120 mg/m^2
+- Bolus 5-FU: 400 -> 320 -> 240 mg/m^2
+- Infusional 5-FU: 2400 -> 2000 -> 1500 mg/m^2
+
+5.1 Aflibercept/placebo specific (Table 8/9)
+Hypertension grade 3 (requires more anti-HTN therapy)
+- Modify anti-HTN drug; delay both FOLFIRI and aflibercept up to 2 weeks until BP <= 150/100 (or systolic < 180 with diastolic < 90 for isolated systolic HTN history)
+- Episode 1 (BP controlled within 2 weeks): readminister both at same dose
+- Episode 2: readminister with aflibercept at level-1
+- Episode 3: discontinue aflibercept
+- BP uncontrolled after 2 weeks delay: omit aflibercept for 1 cycle, then reintroduce at level-1 if controlled; if recurrence => permanently discontinue aflibercept (FOLFIRI may continue)
+
+Hypertension grade 4: cardiologist consult; permanently discontinue aflibercept
+
+Arterial thromboembolic (MI, stroke) grade 3-4: permanently discontinue aflibercept
+Hemorrhage grade 3-4: permanently discontinue aflibercept (grade 3 case-by-case benefit/risk)
+GI perforation / fistula formation any grade: permanently discontinue STUDY treatment (both)
+Reversible posterior leukoencephalopathy any grade: permanently discontinue STUDY treatment (both)
+Venous thromboembolism grade 3 (DVT): treat with heparin, continue treatment; recurrence => discontinue aflibercept
+Venous thromboembolism grade 4 (PE): permanently discontinue aflibercept (case-by-case for asymptomatic PE)
+
+Proteinuria management (Table 9)
+- UPCR <= 1: continue aflibercept full dose
+- UPCR 1-2 without hematuria, proteinuria <= 2 g/24h: continue
+- > 2 g/24h: omit dose; recovery to <= 2 g/24h => resume at level-1
+- > 3.5 g/24h or proteinuria of renal origin with hematuria: omit, nephrology consult
+- Persistent > 2 g/24h on next cycle => permanently discontinue aflibercept
+
+Infusion-related allergic reactions (grade >= 2): premed/observation rules; severe => permanently discontinue aflibercept
+
+5.2 FOLFIRI specific (Tables 12, 13)
+Hematologic
+- Isolated neutropenia: no dose reduction unless grade 4 > 7 days
+- Febrile neutropenia / neutropenic sepsis grade 3-4:
+  - Episode 1: reduce irinotecan by 1 level + start G-CSF for grade >= 3 neutropenia + prophylactic G-CSF in subsequent cycles
+  - Episode 2: reduce 5-FU bolus by 1 level
+  - Episode 3: discontinue chemo
+- Thrombocytopenia grade 3-4:
+  - Episode 1: reduce 5-FU (bolus and infusion) by 1 level
+  - Episode 2: reduce irinotecan by 1 level
+  - Episode 3: discontinue chemo
+
+Non-hematologic
+- Diarrhea grade 3-4:
+  - Episode 1: reduce irinotecan 1 level
+  - Episode 2: reduce 5-FU 1 level
+  - Episode 3: discontinue chemo
+- Stomatitis grade 3: reduce 5-FU 1 level; grade 4: reduce 5-FU 2 levels
+- Palmar-plantar erythrodysesthesia grade 3: reduce 5-FU 1 level
+- Bilirubin grade 3:
+  - Delay until <= grade 1 (<= 1.5x ULN)
+  - Episode 1: no reduction; ep 2: irinotecan -1; ep 3: irinotecan -2; ep 4: discontinue irinotecan
+  - Persistent grade 2 (1.5-3x ULN) after 2 wk delay: irinotecan -2; recurrence => discontinue
+- Bilirubin grade 4 (> 3-10x ULN persistent): permanently discontinue FOLFIRI
+- Transaminase / ALK-P grade 3: delay <= 2 wk; persistent => discontinue irinotecan
+- Hypersensitivity grade 3-4: discontinue irinotecan if related
+
+Late diarrhea management
+- Loperamide 4 mg at onset, then 2 mg q2h until 12 h diarrhea-free
+
+Other toxicities
+- Other grade 3-4 not in tables: hold up to 2 wk; investigator-discretion dose reductions
+- Off study if > 2 FOLFIRI reductions or > 1 aflibercept reduction needed
+
+======================================================================
+6. CONCOMITANT TREATMENTS
+======================================================================
+Allowed
+- Standard FOLFIRI premedication (atropine, antiemetics, loperamide)
+- G-CSF (prophylactic from cycle after first grade >= 3 neutropenia)
+- Stable bisphosphonates
+- Antihypertensives (for aflibercept-induced HTN)
+- Heparins (for grade 3 DVT)
+
+Not allowed
+- Other anticancer therapy
+- Other investigational drugs
+- Concurrent CYP3A4 inducers (phenytoin, phenobarbital, carbamazepine) unless > 7 days washout
+- Strong CYP3A4 inhibitors during irinotecan therapy
+
+======================================================================
+7. ENDPOINTS
+======================================================================
+Primary
+- OS (randomization to death any cause)
+
+Secondary
+- PFS (RECIST progression or death)
+- Objective response rate (CR + PR per RECIST)
+- Safety: TEAEs and lab abnormalities by NCI-CTCAE v3.0
+- PK: free aflibercept and aflibercept:VEGF complex
+- Immunogenicity: anti-aflibercept antibodies
+
+Tumor assessment cadence: every 6 weeks until progression
+Post-progression survival follow-up: every 2 months until death/withdrawal
+
+======================================================================
+8. SAMPLE SIZE & TIMELINE
+======================================================================
+- Total target: ~1200 patients
+- ~150 sites worldwide (except Japan)
+
+======================================================================
+9. AGENT-CONDITIONING FACT SHEET (SHORT FORM)
+======================================================================
+Trial: VELOUR / EFC10262 / NCT00561470
+Disease: 2nd-line metastatic colorectal cancer post-oxaliplatin failure
+Phase: III, randomized 1:1, double-blind, two-arm parallel
+
+Arms
+- A (control, ours): placebo IV q2w + FOLFIRI (LV 400 mg/m^2 + irinotecan 180 mg/m^2 + bolus 5-FU 400 + continuous 5-FU 2400 mg/m^2 over 46 h)
+- B (experimental, not ours): aflibercept 4 mg/kg IV q2w + same FOLFIRI
+
+Cycle: 14 days, no fixed maximum
+Max delay: 2 weeks
+Max dose reductions: 1 for aflibercept/placebo, 2 for FOLFIRI components
+
+Dose levels
+- Aflibercept/placebo: 4 -> 2 mg/kg
+- Irinotecan: 180 -> 150 -> 120 mg/m^2
+- Bolus 5-FU: 400 -> 320 -> 240 mg/m^2
+- Infusional 5-FU: 2400 -> 2000 -> 1500 mg/m^2
+
+Off-treatment triggers (any of)
+- Disease progression (RECIST)
+- 3rd FN/neutropenic-sepsis episode
+- 3rd grade 3-4 thrombocytopenia
+- 3rd grade 3-4 diarrhea
+- Grade 4 bilirubin OR persistent grade 3-4 transaminase/ALK after 2-week delay
+- > 2 FOLFIRI reductions OR > 1 aflibercept reduction needed
+- Any grade GI perforation / fistula
+- Any grade reversible posterior leukoencephalopathy
+- Grade 4 hypertension OR uncontrolled grade 3 HTN despite reduction
+- Grade 3-4 arterial thromboembolic event
+- Grade 3-4 hemorrhage
+- Grade 4 PE
+- Recurrent severe hypersensitivity
+- Persistent proteinuria > 2 g/24h on next cycle (after omission)
+- Treatment delay > 2 weeks
+
+Special FOLFIRI rules
+- BSA capped at 2.0 m^2 for irinotecan and 5-FU dosing
+- Loperamide for late diarrhea (4 mg + 2 mg q2h until 12 h diarrhea-free)
+- Atropine sulphate prophylaxis for irinotecan cholinergic syndrome
+
+Endpoints (primary): OS
+
+Recommended dynamic patient-conditioning fields
+- arm: A (placebo) or B (aflibercept)
+- prior bevacizumab: Y/N (stratification)
+- ECOG PS at baseline (stratification)
+- current cycle number
+- day from C1D1
+- BSA (capped or not)
+- latest ANC / Plt / Hb / bilirubin / AST / ALT / ALK / creatinine / UPCR
+- BP latest and 7-day average
+- proteinuria 24-h status
+- prior FN episode count
+- prior G-CSF use flag
+- accumulated FOLFIRI reductions (max 2)
+- accumulated aflibercept/placebo reductions (max 1)
+- accumulated treatment delay days
+- current HTN management
+
+End of LLM-ready protocol summary.

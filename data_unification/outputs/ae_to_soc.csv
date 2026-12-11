@@ -1,0 +1,444 @@
+﻿term_norm,BC1,BC2,COLO,PROSTATE,n_trials,soc,soc_name,needs_priority_review
+ASTHENIA,1,1745,1,1,4,GEN,General disorders and administration site conditions,True
+DEPRESSION,1,120,1,1,4,PSY,Psychiatric disorders,True
+ARTHRALGIA,1,565,1,1,4,MSK,Musculoskeletal and connective tissue disorders,True
+STOMATITIS,1,880,1,1,4,GI,Gastrointestinal disorders,True
+RHINITIS,1,85,1,1,4,RES,"Respiratory, thoracic and mediastinal disorders",True
+HEADACHE,1,274,1,1,4,NER,Nervous system disorders,True
+INSOMNIA,1,167,1,1,4,PSY,Psychiatric disorders,True
+NAUSEA,1,1562,1,1,4,GI,Gastrointestinal disorders,True
+DIZZINESS,1,36,1,1,4,NER,Nervous system disorders,True
+ALOPECIA,1,2717,1,1,4,SKN,Skin and subcutaneous tissue disorders,True
+DYSPEPSIA,1,221,1,0,3,GI,Gastrointestinal disorders,True
+DYSURIA,1,20,0,1,3,REN,Renal and urinary disorders,True
+DRY MOUTH,1,31,1,0,3,GI,Gastrointestinal disorders,True
+RASH,1,220,1,0,3,SKN,Skin and subcutaneous tissue disorders,True
+ANOREXIA,1,145,0,1,3,MET,Metabolism and nutrition disorders,True
+PAIN,1,154,0,1,3,GEN,General disorders and administration site conditions,True
+LEUKOPENIA,1,117,0,1,3,BLD,Blood and lymphatic system disorders,True
+ARRHYTHMIA,1,20,0,0,2,CRD,Cardiac disorders,False
+THROMBOPHLEB DEEP,1,68,0,0,2,VAS,Vascular disorders,False
+THROMBOCYTOPENIA,1,2,0,0,2,BLD,Blood and lymphatic system disorders,False
+THROMBOPHLEB,1,10,0,0,2,VAS,Vascular disorders,False
+TASTE PERVERS,1,160,0,0,2,NER,Nervous system disorders,False
+WEIGHT INC,1,233,0,0,2,INV,Investigations,False
+VULVOVAGINAL DIS,1,32,0,0,2,REP,Reproductive system and breast disorders,False
+WEIGHT DECREASED,0,0,1,1,2,INV,Investigations,False
+ULCER SKIN,1,1,0,0,2,SKN,Skin and subcutaneous tissue disorders,False
+URIN URGENCY,1,9,0,0,2,REN,Renal and urinary disorders,False
+UG DIS,1,1,0,0,2,REN,Renal and urinary disorders,False
+BLEPHARITIS,1,5,0,0,2,EYE,Eye disorders,False
+ASTHMA,1,4,0,0,2,RES,"Respiratory, thoracic and mediastinal disorders",False
+ABSCESS,1,15,0,0,2,INF,Infections and infestations,False
+ABDO SYND ACUTE,1,1,0,0,2,GI,Gastrointestinal disorders,False
+WEIGHT DEC,1,40,0,0,2,INV,Investigations,False
+SINUSITIS,1,57,0,0,2,INF,Infections and infestations,False
+BRONCHITIS,1,25,0,0,2,INF,Infections and infestations,False
+CARDIOMYOPATHY,1,9,0,0,2,CRD,Cardiac disorders,False
+RHINORRHOEA,0,0,1,1,2,RES,"Respiratory, thoracic and mediastinal disorders",False
+RECTAL DIS,1,6,0,0,2,GI,Gastrointestinal disorders,False
+REACT UNEVAL,1,7,0,0,2,OTH,Other / placeholder / untranslatable,False
+RADIAT INJ,1,2,0,0,2,INJ,"Injury, poisoning and procedural complications",False
+SEPSIS,1,3,0,0,2,INF,Infections and infestations,False
+PRURITUS,1,38,0,0,2,SKN,Skin and subcutaneous tissue disorders,False
+PROCTITIS,1,39,0,0,2,GI,Gastrointestinal disorders,False
+CRAMPS LEG,1,3,0,0,2,MSK,Musculoskeletal and connective tissue disorders,False
+COUGH INC,1,60,0,0,2,RES,"Respiratory, thoracic and mediastinal disorders",False
+COUGH,0,0,1,1,2,RES,"Respiratory, thoracic and mediastinal disorders",False
+CONVULS,1,3,0,0,2,NER,Nervous system disorders,False
+CONSTIPATION,0,0,1,1,2,GI,Gastrointestinal disorders,False
+PYREXIA,0,0,1,1,2,GEN,General disorders and administration site conditions,False
+CONSTIP,1,299,0,0,2,GI,Gastrointestinal disorders,False
+CONJUNCTIVITIS,1,79,0,0,2,EYE,Eye disorders,False
+CHOLECYST,1,1,0,0,2,HEP,Hepatobiliary disorders,False
+COAGUL DIS,1,3,0,0,2,BLD,Blood and lymphatic system disorders,False
+PNEUMONIA,1,9,0,0,2,INF,Infections and infestations,False
+TACHYCARDIA,1,21,0,0,2,CRD,Cardiac disorders,False
+SYNCOPE,1,54,0,0,2,NER,Nervous system disorders,False
+TENOSYNOVITIS,1,4,0,0,2,MSK,Musculoskeletal and connective tissue disorders,False
+SWEAT,1,58,0,0,2,SKN,Skin and subcutaneous tissue disorders,False
+SPEECH DIS,1,3,0,0,2,NER,Nervous system disorders,False
+SKIN DRY,1,12,0,0,2,SKN,Skin and subcutaneous tissue disorders,False
+SKIN DIS,1,12,0,0,2,SKN,Skin and subcutaneous tissue disorders,False
+CELLULITIS,1,59,0,0,2,INF,Infections and infestations,False
+BACK PAIN,0,0,1,1,2,MSK,Musculoskeletal and connective tissue disorders,False
+ARTHRITIS,1,6,0,0,2,MSK,Musculoskeletal and connective tissue disorders,False
+ABDOMINAL PAIN,0,0,1,1,2,GI,Gastrointestinal disorders,False
+DECREASED APPETITE,0,0,1,1,2,MET,Metabolism and nutrition disorders,False
+DEHYDRAT,1,55,0,0,2,MET,Metabolism and nutrition disorders,False
+DERM FUNG,1,6,0,0,2,INF,Infections and infestations,False
+DIABETES MELL,1,7,0,0,2,MET,Metabolism and nutrition disorders,False
+PAROSMIA,1,6,0,0,2,NER,Nervous system disorders,False
+DIARRHEA,1,355,0,0,2,GI,Gastrointestinal disorders,False
+PERIPHERAL SENSORY NEUROPATHY,0,0,1,1,2,NER,Nervous system disorders,False
+PERSON DIS,1,7,0,0,2,PSY,Psychiatric disorders,False
+PNEUMOTHORAX,1,3,0,0,2,RES,"Respiratory, thoracic and mediastinal disorders",False
+PHARYNGITIS,1,67,0,0,2,INF,Infections and infestations,False
+PHLEB,1,41,0,0,2,VAS,Vascular disorders,False
+DYSPNEA,1,686,0,0,2,RES,"Respiratory, thoracic and mediastinal disorders",False
+PAIN KIDNEY,1,1,0,0,2,REN,Renal and urinary disorders,False
+PAIN IN EXTREMITY,0,0,1,1,2,MSK,Musculoskeletal and connective tissue disorders,False
+PANCYTOPENIA,1,1,0,0,2,BLD,Blood and lymphatic system disorders,False
+DEAF,1,13,0,0,2,EAR,Ear and labyrinth disorders,False
+DYSGEUSIA,0,0,1,1,2,NER,Nervous system disorders,False
+DYSMENORRHEA,1,5,0,0,2,REP,Reproductive system and breast disorders,False
+DYSPAREUNIA,1,4,0,0,2,REP,Reproductive system and breast disorders,False
+DRY EYE,1,38,0,0,2,EYE,Eye disorders,False
+DIARRHOEA,0,0,1,1,2,GI,Gastrointestinal disorders,False
+PAIN EYE,1,6,0,0,2,EYE,Eye disorders,False
+PAIN EAR,1,4,0,0,2,EAR,Ear and labyrinth disorders,False
+DIPLOPIA,1,7,0,0,2,EYE,Eye disorders,False
+PAIN CHEST,1,44,0,0,2,GEN,General disorders and administration site conditions,False
+PAIN BREAST,1,17,0,0,2,REP,Reproductive system and breast disorders,False
+PAIN BIL,1,3,0,0,2,HEP,Hepatobiliary disorders,False
+DYSPNOEA,0,0,1,1,2,RES,"Respiratory, thoracic and mediastinal disorders",False
+DYSPHAGIA,1,35,0,0,2,GI,Gastrointestinal disorders,False
+PALPITAT,1,1,0,0,2,CRD,Cardiac disorders,False
+CYST,1,2,0,0,2,GEN,General disorders and administration site conditions,False
+CYSTITIS,1,12,0,0,2,INF,Infections and infestations,False
+OTITIS EXT,1,1,0,0,2,EAR,Ear and labyrinth disorders,False
+OTITIS MED,1,18,0,0,2,EAR,Ear and labyrinth disorders,False
+EFFUS PERICARD,1,2,0,0,2,CRD,Cardiac disorders,False
+EMB PULM,1,1,0,0,2,RES,"Respiratory, thoracic and mediastinal disorders",False
+EDEMA PERIPH,1,265,0,0,2,GEN,General disorders and administration site conditions,False
+EDEMA CONJUNCT,1,1,0,0,2,EYE,Eye disorders,False
+EDEMA,1,26,0,0,2,GEN,General disorders and administration site conditions,False
+EFFUS PLEURAL,1,3,0,0,2,RES,"Respiratory, thoracic and mediastinal disorders",False
+FEBRILE NEUTROPENIA,1,27,0,0,2,BLD,Blood and lymphatic system disorders,False
+FATIGUE,0,0,1,1,2,GEN,General disorders and administration site conditions,False
+ESOPHAGITIS,1,6,0,0,2,GI,Gastrointestinal disorders,False
+EPISTAXIS,1,0,1,0,2,RES,"Respiratory, thoracic and mediastinal disorders",False
+ENZYME ABNORM,1,1,0,0,2,INV,Investigations,False
+ENTEROCOL,1,1,0,0,2,GI,Gastrointestinal disorders,False
+EMOTION LABIL,1,9,0,0,2,PSY,Psychiatric disorders,False
+EAR DIS,1,1,0,0,2,EAR,Ear and labyrinth disorders,False
+OPHTHALMITIS,1,7,0,0,2,EYE,Eye disorders,False
+OEDEMA PERIPHERAL,0,0,1,1,2,GEN,General disorders and administration site conditions,False
+NOCTURIA,1,0,0,1,2,REN,Renal and urinary disorders,False
+NODULE SKIN,1,1,0,0,2,SKN,Skin and subcutaneous tissue disorders,False
+NEUROPATHY PERIPHERAL,0,0,1,1,2,NER,Nervous system disorders,False
+NEUROPATHY,1,345,0,0,2,NER,Nervous system disorders,False
+NERVOUSNESS,1,1,0,0,2,PSY,Psychiatric disorders,False
+NEUTROPENIA,0,0,1,1,2,BLD,Blood and lymphatic system disorders,False
+GINGIVITIS,1,12,0,0,2,GI,Gastrointestinal disorders,False
+GASTROENTERITIS,1,8,0,0,2,INF,Infections and infestations,False
+FLU SYND,1,27,0,0,2,INF,Infections and infestations,False
+PAIN BONE,1,214,0,0,2,MSK,Musculoskeletal and connective tissue disorders,False
+PAIN BACK,1,79,0,0,2,MSK,Musculoskeletal and connective tissue disorders,False
+PAIN ABDO,1,93,0,0,2,GI,Gastrointestinal disorders,False
+PAIN NECK,1,3,0,0,2,MSK,Musculoskeletal and connective tissue disorders,False
+PARAESTHESIA,0,0,1,1,2,NER,Nervous system disorders,False
+NAIL DIS,1,398,0,0,2,SKN,Skin and subcutaneous tissue disorders,False
+NEOPL BREAST,1,3,0,0,2,NEO,"Neoplasms benign, malignant and unspecified",False
+FEVER,1,218,0,0,2,GEN,General disorders and administration site conditions,False
+FLATUL,1,18,0,0,2,GI,Gastrointestinal disorders,False
+GASTRITIS,1,48,0,0,2,GI,Gastrointestinal disorders,False
+MUCOUS MEM DIS,1,18,0,0,2,GEN,General disorders and administration site conditions,False
+MYALGIA,1,752,0,0,2,MSK,Musculoskeletal and connective tissue disorders,False
+MUSCULOSKELETAL PAIN,0,0,1,1,2,MSK,Musculoskeletal and connective tissue disorders,False
+METRORRHAGIA,1,5,0,0,2,REP,Reproductive system and breast disorders,False
+MENS DIS,1,882,0,0,2,REP,Reproductive system and breast disorders,False
+MENORRHAGIA,1,3,0,0,2,REP,Reproductive system and breast disorders,False
+MENOPAUSE,1,1,0,0,2,REP,Reproductive system and breast disorders,False
+MASTITIS,1,25,0,0,2,INF,Infections and infestations,False
+MONILIA VAGINA,1,11,0,0,2,INF,Infections and infestations,False
+MUSCULOSKELETAL CHEST PAIN,0,0,1,1,2,MSK,Musculoskeletal and connective tissue disorders,False
+MUSCLE SPASMS,0,0,1,1,2,MSK,Musculoskeletal and connective tissue disorders,False
+HEM RECTAL,1,5,0,0,2,GI,Gastrointestinal disorders,False
+HEM VAGINAL,1,18,0,0,2,REP,Reproductive system and breast disorders,False
+HEM,1,7,0,0,2,VAS,Vascular disorders,False
+HEM GI,1,1,0,0,2,GI,Gastrointestinal disorders,False
+LYMPHADENO,1,1,0,0,2,BLD,Blood and lymphatic system disorders,False
+LUNG DIS,1,4,0,0,2,RES,"Respiratory, thoracic and mediastinal disorders",False
+LIVER FUNC ABNORM,1,2,0,0,2,HEP,Hepatobiliary disorders,False
+LYMPHANGITIS,1,1,0,0,2,INF,Infections and infestations,False
+LIBIDO DEC,1,4,0,0,2,PSY,Psychiatric disorders,False
+LEUKORRHEA,1,10,0,0,2,REP,Reproductive system and breast disorders,False
+HYPERGLYCEM,1,130,0,0,2,MET,Metabolism and nutrition disorders,False
+HIRSUTISM,1,4,0,0,2,SKN,Skin and subcutaneous tissue disorders,False
+HERPES ZOSTER,1,16,0,0,2,INF,Infections and infestations,False
+LYMPHEDEMA,1,58,0,0,2,VAS,Vascular disorders,False
+MONILIA ORAL,1,76,0,0,2,INF,Infections and infestations,False
+MONILIA,1,6,0,0,2,INF,Infections and infestations,False
+LACRIMATION INCREASED,0,0,1,1,2,EYE,Eye disorders,False
+HEMATURIA,1,2,0,0,2,REN,Renal and urinary disorders,False
+HERPES SIMPLEX,1,23,0,0,2,INF,Infections and infestations,False
+LACRIMATION DIS,1,87,0,0,2,EYE,Eye disorders,False
+ISCHEMIA MYOCARD,1,5,0,0,2,CRD,Cardiac disorders,False
+INJURY ACCID,1,21,0,0,2,INJ,"Injury, poisoning and procedural complications",False
+KIDNEY FAIL,1,2,0,0,2,REN,Renal and urinary disorders,False
+KIDNEY FUNC ABNORM,1,1,0,0,2,REN,Renal and urinary disorders,False
+HYPOKALEM,1,8,0,0,2,MET,Metabolism and nutrition disorders,False
+HYPERTENS,1,31,0,0,2,VAS,Vascular disorders,False
+HYPERHIDROSIS,0,0,1,1,2,SKN,Skin and subcutaneous tissue disorders,False
+INFECT URIN TRACT,1,57,0,0,2,INF,Infections and infestations,False
+INFECT,1,533,0,0,2,INF,Infections and infestations,False
+HYPOTHYR,1,5,0,0,2,END,Endocrine disorders,False
+INJECT SITE REACT,1,48,0,0,2,GEN,General disorders and administration site conditions,False
+HYPOTENS,1,10,0,0,2,VAS,Vascular disorders,False
+VOMIT,1,851,0,0,2,GI,Gastrointestinal disorders,False
+VOMITING,0,0,1,1,2,GI,Gastrointestinal disorders,False
+VOICE ALTERAT,1,2,0,0,2,RES,"Respiratory, thoracic and mediastinal disorders",False
+VISION ABNORM,1,5,0,0,2,EYE,Eye disorders,False
+VASODILAT,1,577,0,0,2,VAS,Vascular disorders,False
+VASC DIS PERIPH,1,1,0,0,2,VAS,Vascular disorders,False
+VERTIGO,1,9,0,0,2,EAR,Ear and labyrinth disorders,False
+VEIN VARICOSE,1,2,0,0,2,VAS,Vascular disorders,False
+ANXIETY,1,109,0,0,2,PSY,Psychiatric disorders,False
+VAGINITIS,1,56,0,0,2,INF,Infections and infestations,False
+AMNESIA,1,3,0,0,2,NER,Nervous system disorders,False
+ANEMIA,1,29,0,0,2,BLD,Blood and lymphatic system disorders,False
+AMENORRHEA,1,1,0,0,2,REP,Reproductive system and breast disorders,False
+AMBLYOPIA,1,133,0,0,2,EYE,Eye disorders,False
+ALLERG REACT,1,91,0,0,2,IMM,Immune system disorders,False
+ABSCESS PERIODONT,1,17,0,0,2,INF,Infections and infestations,False
+ABSZESS LEFT SIDE,1,0,0,0,1,INF,Infections and infestations,False
+ACNE,0,9,0,0,1,SKN,Skin and subcutaneous tissue disorders,False
+ADENOMA THYR,0,1,0,0,1,NEO,"Neoplasms benign, malignant and unspecified",False
+AGITATION,1,0,0,0,1,PSY,Psychiatric disorders,False
+ANAEMIA,0,0,0,1,1,BLD,Blood and lymphatic system disorders,False
+APNEA,1,0,0,0,1,RES,"Respiratory, thoracic and mediastinal disorders",False
+APPETITE INC,0,1,0,0,1,MET,Metabolism and nutrition disorders,False
+URTICARIA,0,7,0,0,1,SKN,Skin and subcutaneous tissue disorders,False
+UTER DIS,0,1,0,0,1,REP,Reproductive system and breast disorders,False
+UTER FIBROID ENLARGE,0,1,0,0,1,REP,Reproductive system and breast disorders,False
+UVEITIS,0,1,0,0,1,EYE,Eye disorders,False
+VASC DIS,0,5,0,0,1,VAS,Vascular disorders,False
+VITREOUS DIS,0,5,0,0,1,EYE,Eye disorders,False
+ABSCESS BREAST,1,0,0,0,1,INF,Infections and infestations,False
+HYPOTENS POST,1,0,0,0,1,VAS,Vascular disorders,False
+HYPOXIA,0,3,0,0,1,RES,"Respiratory, thoracic and mediastinal disorders",False
+ILEUS,0,1,0,0,1,GI,Gastrointestinal disorders,False
+INCONTIN URIN,0,4,0,0,1,REN,Renal and urinary disorders,False
+INFECT VIRAL,0,1,0,0,1,INF,Infections and infestations,False
+INFECTION,1,0,0,0,1,INF,Infections and infestations,False
+INFECTION (DOCUMENTED CLINICALLY OR MICROBIOLOGICALLY WITH GR3 OR 4 NEUTROPENIA),0,2,0,0,1,INF,Infections and infestations,False
+INFECTION WITHOUT NEUTROPENIA,0,28,0,0,1,INF,Infections and infestations,False
+"INFECTION/FEBRILE NEUTROPENIA-OTHER (SPECIFY, __________)",0,2,0,0,1,INF,Infections and infestations,False
+INFLAM INJECT SITE,0,2,0,0,1,GEN,General disorders and administration site conditions,False
+INFLAMATION VAGINA,1,0,0,0,1,REP,Reproductive system and breast disorders,False
+INFLAMMATION,1,0,0,0,1,GEN,General disorders and administration site conditions,False
+INFLAMMATION LEFT EAR,1,0,0,0,1,EAR,Ear and labyrinth disorders,False
+HYPERHYDRATION,1,0,0,0,1,MET,Metabolism and nutrition disorders,False
+HYPERKALEM,0,3,0,0,1,MET,Metabolism and nutrition disorders,False
+HYPERLIPEM,1,0,0,0,1,MET,Metabolism and nutrition disorders,False
+HYPERPLASIA ENDOMETR,0,2,0,0,1,REP,Reproductive system and breast disorders,False
+HYPERTENSION,0,0,1,0,1,VAS,Vascular disorders,False
+HYPERTHYR,0,2,0,0,1,END,Endocrine disorders,False
+HYPERTONIA,0,4,0,0,1,NER,Nervous system disorders,False
+HYPERVENTIL,1,0,0,0,1,RES,"Respiratory, thoracic and mediastinal disorders",False
+HYPOCALCEM,1,0,0,0,1,MET,Metabolism and nutrition disorders,False
+HYPOKINESIA,1,0,0,0,1,NER,Nervous system disorders,False
+HYPOMAGNESEM,0,4,0,0,1,MET,Metabolism and nutrition disorders,False
+HYPONATREM,0,1,0,0,1,MET,Metabolism and nutrition disorders,False
+IRITIS,0,1,0,0,1,EYE,Eye disorders,False
+JOINT DIS,0,5,0,0,1,MSK,Musculoskeletal and connective tissue disorders,False
+KERATITIS,0,1,0,0,1,EYE,Eye disorders,False
+KIDNEY CALCULUS,0,1,0,0,1,REN,Renal and urinary disorders,False
+LACTATION FEM,1,0,0,0,1,REP,Reproductive system and breast disorders,False
+LARYNGITIS,0,5,0,0,1,INF,Infections and infestations,False
+LDH INC,1,0,0,0,1,INV,Investigations,False
+LEFT LEG NECROSIS,1,0,0,0,1,GEN,General disorders and administration site conditions,False
+HEMOLYSIS,1,0,0,0,1,BLD,Blood and lymphatic system disorders,False
+HERNIA,0,1,0,0,1,GI,Gastrointestinal disorders,False
+HERPES ZOSTER INFECTION AT RIGHT CHEST W,1,0,0,0,1,INF,Infections and infestations,False
+HICKMAN LINE INFECTION,1,0,0,0,1,INF,Infections and infestations,False
+HIPOTHYROIDISM,1,0,0,0,1,END,Endocrine disorders,False
+HOT FLUSH,0,0,0,1,1,VAS,Vascular disorders,False
+HURT BURN,1,0,0,0,1,GI,Gastrointestinal disorders,False
+HYDROCEPHALUS,1,0,0,0,1,NER,Nervous system disorders,False
+HYDRONEPHROSIS,0,0,0,1,1,REN,Renal and urinary disorders,False
+HYPERCALCEM,0,6,0,0,1,MET,Metabolism and nutrition disorders,False
+HYPERESTHESIA,0,1,0,0,1,NER,Nervous system disorders,False
+LEFT OTALGIA HEADACHES,1,0,0,0,1,EAR,Ear and labyrinth disorders,False
+LEFT VENTRICULAR DYSFUNCTION,0,0,0,1,1,CRD,Cardiac disorders,False
+LEG PAINS (RIGHT AND LEFT),1,0,0,0,1,MSK,Musculoskeletal and connective tissue disorders,False
+LETHARGY,0,0,1,0,1,GEN,General disorders and administration site conditions,False
+LIVER CIRRHO,0,2,0,0,1,HEP,Hepatobiliary disorders,False
+LIVER FAIL,0,2,0,0,1,HEP,Hepatobiliary disorders,False
+LIVER FATTY,0,2,0,0,1,HEP,Hepatobiliary disorders,False
+LOW HEMOGLOBIN,1,0,0,0,1,BLD,Blood and lymphatic system disorders,False
+LUMP IN BREAST SCAR (RIGHT),1,0,0,0,1,REP,Reproductive system and breast disorders,False
+HAERROIDS,1,0,0,0,1,GI,Gastrointestinal disorders,False
+HAIR DIS,0,1,0,0,1,SKN,Skin and subcutaneous tissue disorders,False
+HALLUCIN,0,4,0,0,1,PSY,Psychiatric disorders,False
+HEALING ABNORM,0,6,0,0,1,INJ,"Injury, poisoning and procedural complications",False
+HEART ARREST,0,1,0,0,1,CRD,Cardiac disorders,False
+HEART FAIL,0,4,0,0,1,CRD,Cardiac disorders,False
+HEART FAIL LEFT,0,32,0,0,1,CRD,Cardiac disorders,False
+HEM CYSTITIS,1,0,0,0,1,REN,Renal and urinary disorders,False
+HEM GUM,1,0,0,0,1,GI,Gastrointestinal disorders,False
+HEM INTRACRAN,0,2,0,0,1,NER,Nervous system disorders,False
+HEM UTER,0,1,0,0,1,REP,Reproductive system and breast disorders,False
+MALAISE,1,0,0,0,1,GEN,General disorders and administration site conditions,False
+MALIGNANT NODULE-MASTECTOMY SCAR,1,0,0,0,1,NEO,"Neoplasms benign, malignant and unspecified",False
+MAZERATION OF THE LEFT UNDER ARM,1,0,0,0,1,SKN,Skin and subcutaneous tissue disorders,False
+MENINGEAL SYMPTOMS,1,0,0,0,1,NER,Nervous system disorders,False
+MIGRAINE,1,0,0,0,1,NER,Nervous system disorders,False
+MONILIA GI,1,0,0,0,1,INF,Infections and infestations,False
+MOOD ALTERATIONS,1,0,0,0,1,PSY,Psychiatric disorders,False
+MOVEMENT DIS,0,3,0,0,1,NER,Nervous system disorders,False
+MUSCULAR WEAKNESS,0,0,0,1,1,MSK,Musculoskeletal and connective tissue disorders,False
+MYASTHENIA,0,15,0,0,1,MSK,Musculoskeletal and connective tissue disorders,False
+MYELOPROLIF DIS,0,1,0,0,1,BLD,Blood and lymphatic system disorders,False
+MYOPATHY,0,1,0,0,1,MSK,Musculoskeletal and connective tissue disorders,False
+MYOSITIS,0,2,0,0,1,MSK,Musculoskeletal and connective tissue disorders,False
+NAIL DISORDER,0,0,0,1,1,SKN,Skin and subcutaneous tissue disorders,False
+NECK RIGID,0,2,0,0,1,MSK,Musculoskeletal and connective tissue disorders,False
+FIBRILLAT ATR,1,0,0,0,1,CRD,Cardiac disorders,False
+FLUSHING,0,0,1,0,1,VAS,Vascular disorders,False
+FURUNCULOSIS,0,3,0,0,1,INF,Infections and infestations,False
+GAIT ABNORM,0,2,0,0,1,NER,Nervous system disorders,False
+GGTP INC,0,3,0,0,1,INV,Investigations,False
+GI DIS,1,0,0,0,1,GI,Gastrointestinal disorders,False
+GLAUCOMA,0,1,0,0,1,EYE,Eye disorders,False
+GLOSSITIS,0,2,0,0,1,GI,Gastrointestinal disorders,False
+GROIN PAIN,0,0,0,1,1,MSK,Musculoskeletal and connective tissue disorders,False
+HAEMATURIA,0,0,0,1,1,REN,Renal and urinary disorders,False
+NEOPL UTER,0,5,0,0,1,NEO,"Neoplasms benign, malignant and unspecified",False
+NEPHRITIS,0,2,0,0,1,REN,Renal and urinary disorders,False
+NEURALGIA,0,50,0,0,1,NER,Nervous system disorders,False
+NEUROLOGICAL EXTRAPYRAMIDAL SYNDROM,1,0,0,0,1,NER,Nervous system disorders,False
+NIGTH SWEAT,1,0,0,0,1,GEN,General disorders and administration site conditions,False
+OCULOGYRIC CRISIS,1,0,0,0,1,NER,Nervous system disorders,False
+OSTEOCHONDRITIS-STERNOCOSTAL,1,0,0,0,1,MSK,Musculoskeletal and connective tissue disorders,False
+OSTEOPOROSIS,0,8,0,0,1,MSK,Musculoskeletal and connective tissue disorders,False
+ENCEPHALOPATHY,0,2,0,0,1,NER,Nervous system disorders,False
+ENDOMETR DIS,0,3,0,0,1,REP,Reproductive system and breast disorders,False
+ENTERITIS,0,3,0,0,1,GI,Gastrointestinal disorders,False
+ENTEROCOL PSEUDOMEM,0,3,0,0,1,GI,Gastrointestinal disorders,False
+EPITELIT,1,0,0,0,1,SKN,Skin and subcutaneous tissue disorders,False
+ERUCTAT,0,5,0,0,1,GI,Gastrointestinal disorders,False
+ERYTHEMA MULT,0,3,0,0,1,SKN,Skin and subcutaneous tissue disorders,False
+EXTRASYSTOLES VENT,0,1,0,0,1,CRD,Cardiac disorders,False
+EYE DIS,0,2,0,0,1,EYE,Eye disorders,False
+ECCHYMOSIS,0,6,0,0,1,SKN,Skin and subcutaneous tissue disorders,False
+ECZEMA,0,4,0,0,1,SKN,Skin and subcutaneous tissue disorders,False
+EDEMA FACE,0,4,0,0,1,GEN,General disorders and administration site conditions,False
+EDEMA TONGUE,0,4,0,0,1,GI,Gastrointestinal disorders,False
+EEG ABNORM,0,1,0,0,1,INV,Investigations,False
+EJECTION FRACTION DECREASED,0,0,0,1,1,INV,Investigations,False
+ELEVATED ASAT AND ALAT,1,0,0,0,1,INV,Investigations,False
+EMB,0,1,0,0,1,VAS,Vascular disorders,False
+OSTEOPOROSIS FRACT,0,6,0,0,1,MSK,Musculoskeletal and connective tissue disorders,False
+OTHER_AE,0,0,1,0,1,OTH,Other / placeholder / untranslatable,False
+PAIN (L) EAR LOBE,1,0,0,0,1,EAR,Ear and labyrinth disorders,False
+PAIN (STOMACH CRAMPS),1,0,0,0,1,GI,Gastrointestinal disorders,False
+PAIN - SHOULDER,1,0,0,0,1,MSK,Musculoskeletal and connective tissue disorders,False
+DISTURBED REACTIVITY,1,0,0,0,1,PSY,Psychiatric disorders,False
+DRY / GRITTY EYES,1,0,0,0,1,EYE,Eye disorders,False
+DRY SKIN,0,0,1,0,1,SKN,Skin and subcutaneous tissue disorders,False
+DYSPHONIA,0,0,1,0,1,RES,"Respiratory, thoracic and mediastinal disorders",False
+PAIN INJECT SITE,0,7,0,0,1,GEN,General disorders and administration site conditions,False
+PAIN LOWER BACK,1,0,0,0,1,MSK,Musculoskeletal and connective tissue disorders,False
+PAIN OF THE THORAX,1,0,0,0,1,MSK,Musculoskeletal and connective tissue disorders,False
+PAIN PELVIC,0,4,0,0,1,REP,Reproductive system and breast disorders,False
+PAIN RELATED TO INFECTION,1,0,0,0,1,INF,Infections and infestations,False
+PAINFUL PILES,1,0,0,0,1,GI,Gastrointestinal disorders,False
+PALLOR,0,1,0,0,1,SKN,Skin and subcutaneous tissue disorders,False
+PALMAR-PLANTAR ERYTHRODYSAESTHESIA SYNDROME,0,0,1,0,1,SKN,Skin and subcutaneous tissue disorders,False
+PAPILLEDEMA,0,3,0,0,1,EYE,Eye disorders,False
+PARALYSIS EXTRAOCUL,0,2,0,0,1,NER,Nervous system disorders,False
+CREATININE INC,0,1,0,0,1,INV,Investigations,False
+CRUSHING CHEST PAIN,1,0,0,0,1,CRD,Cardiac disorders,False
+CUSHINGS SYND,0,9,0,0,1,END,Endocrine disorders,False
+DEEP VEIN THROMBOSIS,0,0,1,0,1,VAS,Vascular disorders,False
+DELUSIONS,0,2,0,0,1,PSY,Psychiatric disorders,False
+DERM EXFOL,0,121,0,0,1,SKN,Skin and subcutaneous tissue disorders,False
+DERMATAMYOSITIS,1,0,0,0,1,MSK,Musculoskeletal and connective tissue disorders,False
+PARALYSIS FACIAL,0,1,0,0,1,NER,Nervous system disorders,False
+PARATHYR DIS,0,2,0,0,1,END,Endocrine disorders,False
+PHLEBITIS SUPERFICIAL,0,0,1,0,1,VAS,Vascular disorders,False
+PHLEBO TROMBOSIS,1,0,0,0,1,VAS,Vascular disorders,False
+PHOTOPHOBIA,0,5,0,0,1,EYE,Eye disorders,False
+PHOTOSENSITIVITY,0,3,0,0,1,SKN,Skin and subcutaneous tissue disorders,False
+PICC LINE INFECTION,1,0,0,0,1,INF,Infections and infestations,False
+PNEUMONIA INTERSTIT,0,3,0,0,1,RES,"Respiratory, thoracic and mediastinal disorders",False
+PNEUMONIT,1,0,0,0,1,RES,"Respiratory, thoracic and mediastinal disorders",False
+CHOLELITH,0,4,0,0,1,HEP,Hepatobiliary disorders,False
+CHRONIC PANCREATITIS,1,0,0,0,1,GI,Gastrointestinal disorders,False
+COAGULASE NEGATIVE STAPH,1,0,0,0,1,INF,Infections and infestations,False
+COLITIS,0,6,0,0,1,GI,Gastrointestinal disorders,False
+CONFUS,0,8,0,0,1,PSY,Psychiatric disorders,False
+COUGH &  COLD,1,0,0,0,1,INF,Infections and infestations,False
+CREATINE PK INC,0,1,0,0,1,INV,Investigations,False
+POLLAKIURIA,0,0,0,1,1,REN,Renal and urinary disorders,False
+POLYURIA,0,1,0,0,1,REN,Renal and urinary disorders,False
+POSTOPERATIVE RESTRITED MOVEMENT,1,0,0,0,1,SUR,Surgical and medical procedures,False
+PSORIASIS,0,2,0,0,1,SKN,Skin and subcutaneous tissue disorders,False
+PSYCHOSIS,0,1,0,0,1,PSY,Psychiatric disorders,False
+PULMONARY EDEMA,1,0,0,0,1,RES,"Respiratory, thoracic and mediastinal disorders",False
+PULMONARY EMBOLISM,0,0,1,0,1,RES,"Respiratory, thoracic and mediastinal disorders",False
+RASH MAC PAP,0,183,0,0,1,SKN,Skin and subcutaneous tissue disorders,False
+RASH PUST,1,0,0,0,1,SKN,Skin and subcutaneous tissue disorders,False
+RASH VESIC BULL,0,4,0,0,1,SKN,Skin and subcutaneous tissue disorders,False
+RESPIRAT DIS,0,3,0,0,1,RES,"Respiratory, thoracic and mediastinal disorders",False
+RHINOCONJUNCTIVITIS,1,0,0,0,1,RES,"Respiratory, thoracic and mediastinal disorders",False
+RIGHT BREAST 3 LUMPS,1,0,0,0,1,REP,Reproductive system and breast disorders,False
+SALIVA INC,0,3,0,0,1,GI,Gastrointestinal disorders,False
+SARCOIDOSIS,0,1,0,0,1,IMM,Immune system disorders,False
+SCAR NODULE RESECTION,1,0,0,0,1,INJ,"Injury, poisoning and procedural complications",False
+SENSITIVITY (L) CHEST WALL,1,0,0,0,1,NER,Nervous system disorders,False
+SGOT INC,0,13,0,0,1,INV,Investigations,False
+SGPT INC,0,20,0,0,1,INV,Investigations,False
+SHOCK LIVER,1,0,0,0,1,HEP,Hepatobiliary disorders,False
+SKIN ARTHRALGIA,1,0,0,0,1,MSK,Musculoskeletal and connective tissue disorders,False
+BREAST ENLARGE,0,2,0,0,1,REP,Reproductive system and breast disorders,False
+BREAST FIBROCYST,0,1,0,0,1,REP,Reproductive system and breast disorders,False
+BREAST WOUND - SEROMA + CELLULITIS GRADE,1,0,0,0,1,INJ,"Injury, poisoning and procedural complications",False
+BRWSING (RECTAL),1,0,0,0,1,GI,Gastrointestinal disorders,False
+BURSITIS,1,0,0,0,1,MSK,Musculoskeletal and connective tissue disorders,False
+CARDIOVASC DIS,1,0,0,0,1,CRD,Cardiac disorders,False
+CATARACT,0,3,0,0,1,EYE,Eye disorders,False
+CATARACT NOS,1,0,0,0,1,EYE,Eye disorders,False
+CEREBELL SYND,1,0,0,0,1,NER,Nervous system disorders,False
+CEREBROVASC ACCID,0,3,0,0,1,NER,Nervous system disorders,False
+CHEILITIS,0,1,0,0,1,GI,Gastrointestinal disorders,False
+CHEST PAIN PLEURETIC,1,0,0,0,1,RES,"Respiratory, thoracic and mediastinal disorders",False
+CHILLS,0,4,0,0,1,GEN,General disorders and administration site conditions,False
+SKIN DISCOLOR,0,4,0,0,1,SKN,Skin and subcutaneous tissue disorders,False
+SKIN HYPERPIGMENTATION,0,0,1,0,1,SKN,Skin and subcutaneous tissue disorders,False
+SKIN RASH,1,0,0,0,1,SKN,Skin and subcutaneous tissue disorders,False
+SKIN REDNESS MAMMA LEFT,1,0,0,0,1,SKN,Skin and subcutaneous tissue disorders,False
+SLEEP DIS,1,0,0,0,1,PSY,Psychiatric disorders,False
+SPUTUM INC,0,2,0,0,1,RES,"Respiratory, thoracic and mediastinal disorders",False
+STUPOR,0,1,0,0,1,NER,Nervous system disorders,False
+TASTE LOSS,0,1,0,0,1,NER,Nervous system disorders,False
+TENESMUS,0,1,0,0,1,GI,Gastrointestinal disorders,False
+THINKING ABNORM,0,3,0,0,1,PSY,Psychiatric disorders,False
+THIRST,0,2,0,0,1,GEN,General disorders and administration site conditions,False
+THROM,1,0,0,0,1,VAS,Vascular disorders,False
+THROMBOSIS IN VENA SYN DXT,1,0,0,0,1,VAS,Vascular disorders,False
+THROMBOSIS PULMONARY EMBOLYS,1,0,0,0,1,RES,"Respiratory, thoracic and mediastinal disorders",False
+THYR DIS,0,1,0,0,1,END,Endocrine disorders,False
+TINNITUS,0,2,0,0,1,EAR,Ear and labyrinth disorders,False
+TISSUE GROWTH (R) LEG,1,0,0,0,1,NEO,"Neoplasms benign, malignant and unspecified",False
+TONGUE DIS,0,2,0,0,1,GI,Gastrointestinal disorders,False
+TOOTH CARIES,1,0,0,0,1,GI,Gastrointestinal disorders,False
+TOOTH DIS,0,8,0,0,1,GI,Gastrointestinal disorders,False
+ARTERIOSCLEROSIS,0,1,0,0,1,VAS,Vascular disorders,False
+ARTHROSIS,0,2,0,0,1,MSK,Musculoskeletal and connective tissue disorders,False
+ASCITES,0,1,0,0,1,GI,Gastrointestinal disorders,False
+ATAXIA,0,4,0,0,1,NER,Nervous system disorders,False
+BILIAR LITIASIS,1,0,0,0,1,HEP,Hepatobiliary disorders,False
+BILIRUBINEM,0,2,0,0,1,INV,Investigations,False
+BLIND,0,1,0,0,1,EYE,Eye disorders,False
+BONE PAIN,0,0,0,1,1,MSK,Musculoskeletal and connective tissue disorders,False
+BREAST ENGORGE,0,1,0,0,1,REP,Reproductive system and breast disorders,False
+TOOTH EXTRACTION (PUS),1,0,0,0,1,SUR,Surgical and medical procedures,False
+TREMOR,1,0,0,0,1,NER,Nervous system disorders,False
+ULCER CORNEAL,1,0,0,0,1,EYE,Eye disorders,False
+ULCER INTEST,1,0,0,0,1,GI,Gastrointestinal disorders,False
+ULCER MOUTH,0,3,0,0,1,GI,Gastrointestinal disorders,False
+ULCER PEPTIC,1,0,0,0,1,GI,Gastrointestinal disorders,False
+ULCER STOMACH,0,1,0,0,1,GI,Gastrointestinal disorders,False
+ULCERA TOES,1,0,0,0,1,SKN,Skin and subcutaneous tissue disorders,False
+UNTRANSLATABLE,0,2,0,0,1,OTH,Other / placeholder / untranslatable,False
+URIN FREQUENCY,1,0,0,0,1,REN,Renal and urinary disorders,False
+URIN RETENT,0,1,0,0,1,REN,Renal and urinary disorders,False
+URIN TRACT DIS,1,0,0,0,1,REN,Renal and urinary disorders,False
+URINARY TRACT INFECTION,0,0,1,0,1,INF,Infections and infestations,False
+VULVOVAGINITIS,0,4,0,0,1,INF,Infections and infestations,False
+ABDOMINAL PAIN UPPER,0,0,1,0,1,GI,Gastrointestinal disorders,False
+99,0,5,0,0,1,OTH,Other / placeholder / untranslatable,False
+(RETAL) BLEEDING,1,0,0,0,1,GI,Gastrointestinal disorders,False

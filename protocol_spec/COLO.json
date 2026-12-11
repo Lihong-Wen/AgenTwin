@@ -1,0 +1,53 @@
+{
+  "trial": "COLO",
+  "trial_id": "NCT00561470",
+  "trial_name": "VELOUR / EFC10262",
+  "cycle_days_default": 14,
+  "max_delay_days": 14,
+  "max_reductions_per_drug": 2,
+  "regimens": {
+    "FOLFIRI": {
+      "cycle_days": 14,
+      "drugs": [
+        {"drug": "PLACEBO", "dose_value": null, "dose_unit": null, "route": "IV"},
+        {"drug": "LEUCOVORIN", "dose_value": 400.0, "dose_unit": "mg/m2", "route": "IV"},
+        {"drug": "IRINOTECAN", "dose_value": 180.0, "dose_unit": "mg/m2", "route": "IV"},
+        {"drug": "FLUOROURACIL", "dose_value": 400.0, "dose_unit": "mg/m2", "route": "IV"}
+      ]
+    }
+  },
+  "arm_to_regimen_sequence": {
+    "PLACEBO_FOLFIRI": "repeat_FOLFIRI_until_progression"
+  },
+  "dose_levels": {
+    "IRINOTECAN": [180.0, 150.0, 120.0],
+    "FLUOROURACIL": [400.0, 320.0, 240.0],
+    "PLACEBO": [null]
+  },
+  "safety_thresholds": [
+    {"id": "ANC_grade4_long", "test": "ANC", "lab_grade_min": 4, "action": "add_gcsf"},
+    {"id": "AE_FN", "ae_term": "Febrile neutropenia", "ae_grade_min": 3,
+     "action_sequence": ["reduce_irinotecan", "reduce_5fu", "discontinue"]},
+    {"id": "PLT_grade3", "test": "PLT", "lab_grade_min": 3,
+     "action_sequence": ["reduce_5fu", "reduce_irinotecan", "discontinue"]},
+    {"id": "AE_grade3_diarrhea", "ae_soc": "GI", "ae_term_keywords": ["DIARRHEA", "DIARRHOEA"], "ae_grade_min": 3,
+     "action_sequence": ["reduce_irinotecan", "reduce_5fu", "discontinue"]},
+    {"id": "AE_grade3_stomatitis", "ae_term": "STOMATITIS", "ae_grade_min": 3, "action": "reduce_5fu"},
+    {"id": "AE_grade3_PPE", "ae_term": "PALMAR-PLANTAR ERYTHRODYSAESTHESIA SYNDROME", "ae_grade_min": 3, "action": "reduce_5fu"},
+    {"id": "BILI_grade3", "test": "BILI", "lab_grade_min": 3, "action": "delay_then_reduce_irinotecan"},
+    {"id": "BILI_grade4", "test": "BILI", "lab_grade_min": 4, "action": "discontinue"},
+    {"id": "AST_grade3", "test": "AST", "lab_grade_min": 3, "action": "delay"},
+    {"id": "ALT_grade3", "test": "ALT", "lab_grade_min": 3, "action": "delay"}
+  ],
+  "off_treatment_triggers": [
+    {"id": "delay_exceeded", "rule": "treatment_delay_days > 14"},
+    {"id": "third_FN_event", "rule": "fn_events > 2"},
+    {"id": "third_severe_diarrhea", "rule": "g3_diarrhea_events > 2"},
+    {"id": "GI_perforation", "rule": "ae_term == 'GI_PERFORATION'"},
+    {"id": "BILI_grade4", "rule": "lab_BILI_grade == 4"}
+  ],
+  "supportive_care_rules": {
+    "atropine_pre_irinotecan": {"drug": "ATROPINE", "schedule": "before each irinotecan"},
+    "loperamide_for_late_diarrhea": "4 mg at onset, 2 mg q2h until 12h diarrhea-free"
+  }
+}

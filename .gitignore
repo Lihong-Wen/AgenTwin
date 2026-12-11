@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Trained checkpoints / run outputs
+runs/
+
+# Patient-level data and splits (Project Data Sphere DUA — never commit)
+data/*.jsonl
+data/splits/
+data/pds_raw/
+
+# Full protocol text extracted from the PDS download (confidential, never commit)
+data_unification/protocol_text/
+
+# Logs / scratch
+*.log
+.DS_Store

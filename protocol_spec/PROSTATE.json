@@ -1,0 +1,56 @@
+{
+  "trial": "PROSTATE",
+  "trial_id": "NCT00417079",
+  "trial_name": "TROPIC / EFC6193",
+  "cycle_days_default": 21,
+  "max_cycles": 10,
+  "max_delay_days": 14,
+  "max_reductions_per_drug": 1,
+  "regimens": {
+    "MITOX_PRED": {
+      "cycle_days": 21,
+      "drugs": [
+        {"drug": "MITOXANTRONE", "dose_value": 12.0, "dose_unit": "mg/m2", "route": "IV"},
+        {"drug": "PREDNISONE", "dose_value": 10.0, "dose_unit": "mg", "route": "PO", "schedule": "daily"}
+      ]
+    }
+  },
+  "arm_to_regimen_sequence": {
+    "MITOXANTRONE_PRED": "repeat_MITOX_PRED_max_10_cycles"
+  },
+  "dose_levels": {
+    "MITOXANTRONE": [12.0, 10.0],
+    "PREDNISONE": [10.0]
+  },
+  "safety_thresholds": [
+    {"id": "ANC_grade4_or_FN_complicated", "test": "ANC", "lab_grade_min": 4,
+     "action_sequence": ["delay_then_gcsf", "dose_reduce", "discontinue"]},
+    {"id": "AE_FN", "ae_term": "Febrile neutropenia", "ae_grade_min": 3,
+     "action_sequence": ["add_gcsf_prophylaxis", "dose_reduce", "discontinue"]},
+    {"id": "PLT_grade3", "test": "PLT", "lab_grade_min": 3, "action": "delay"},
+    {"id": "PLT_grade4", "test": "PLT", "lab_grade_min": 4, "action": "delay_then_reduce"},
+    {"id": "AE_grade3_NV", "ae_soc": "GI", "ae_term_keywords": ["NAUSEA", "VOMIT"], "ae_grade_min": 3,
+     "action_sequence": ["dose_reduce", "discontinue"]},
+    {"id": "AE_grade3_diarrhea", "ae_soc": "GI", "ae_term_keywords": ["DIARRHEA", "DIARRHOEA"], "ae_grade_min": 3,
+     "action_sequence": ["loperamide_then_dose_reduce", "discontinue"]},
+    {"id": "AE_grade3_stomatitis", "ae_term": "STOMATITIS", "ae_grade_min": 3, "action": "dose_reduce_with_hold"},
+    {"id": "AE_grade4_stomatitis", "ae_term": "STOMATITIS", "ae_grade_min": 4, "action": "discontinue"},
+    {"id": "AE_grade2_neuropathy", "ae_soc": "NER", "ae_term_keywords": ["NEUROPATHY"], "ae_grade_min": 2, "action": "dose_reduce"},
+    {"id": "AE_grade3_neuropathy", "ae_soc": "NER", "ae_term_keywords": ["NEUROPATHY"], "ae_grade_min": 3, "action": "discontinue"},
+    {"id": "BILI_grade2", "test": "BILI", "lab_grade_min": 2, "action": "delay_then_reduce"},
+    {"id": "AST_grade3", "test": "AST", "lab_grade_min": 3, "action": "delay_then_reduce"}
+  ],
+  "off_treatment_triggers": [
+    {"id": "max_cycles_reached", "rule": "cycle_number > 10"},
+    {"id": "delay_exceeded", "rule": "treatment_delay_days > 14"},
+    {"id": "second_reduction", "rule": "reductions_per_drug > 1"},
+    {"id": "anaphylaxis", "rule": "ae_grade == 4 and ae_soc == 'IMM'"},
+    {"id": "mitox_cumulative", "rule": "cumulative_mitoxantrone > 140"},
+    {"id": "lvef_drop", "rule": "lvef_decrease >= 10 and lvef < 50"}
+  ],
+  "supportive_care_rules": {
+    "h2_antagonist_recommended": "RANITIDINE (NOT cimetidine) before each cycle",
+    "antiemetic_5ht3": "ondansetron / granisetron / dolasetron PRN",
+    "gcsf_after_first_event": "from cycle 2+ at investigator discretion"
+  }
+}

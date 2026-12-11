@@ -1,0 +1,293 @@
+{
+  "version": "v0.1",
+  "n_arms": 8,
+  "n_drugs": 12,
+  "n_regimens": 6,
+  "n_drug_classes": 9,
+  "arm_vocab": [
+    "BC1::AC_CMF",
+    "BC1::AC_ONLY",
+    "BC1::A_ONLY",
+    "BC1::CMF_ONLY",
+    "BC1::NO_CHEMO",
+    "BC2::AC_T",
+    "COLO::PLACEBO_FOLFIRI",
+    "PROSTATE::MITOXANTRONE_PRED"
+  ],
+  "drug_class_vocab": [
+    "alkylating",
+    "anthracenedione",
+    "anthracycline",
+    "antimetabolite",
+    "corticosteroid",
+    "placebo",
+    "rescue_modulator",
+    "taxane",
+    "topoisomerase_I_inhibitor"
+  ],
+  "regimen_vocab": [
+    "A",
+    "AC",
+    "AC_to_T",
+    "CMF",
+    "FOLFIRI",
+    "MITOX_PRED"
+  ],
+  "arms": {
+    "BC1::AC_CMF": {
+      "trial": "BC1",
+      "n_patients": 937,
+      "n_cycles_planned": "4 AC + 3 CMF",
+      "regimen_components": [
+        "AC",
+        "CMF"
+      ],
+      "drug_classes": [
+        "anthracycline",
+        "alkylating",
+        "antimetabolite"
+      ],
+      "is_completed_protocol": true,
+      "note": "BIG 2-98 Arm A2 (control: 4 AC -> 3 CMF), full protocol completion"
+    },
+    "BC1::AC_ONLY": {
+      "trial": "BC1",
+      "n_patients": 10,
+      "n_cycles_planned": "AC only (no CMF)",
+      "regimen_components": [
+        "AC"
+      ],
+      "drug_classes": [
+        "anthracycline",
+        "alkylating"
+      ],
+      "is_completed_protocol": false,
+      "note": "BC1 patients who started AC but did not progress to CMF"
+    },
+    "BC1::A_ONLY": {
+      "trial": "BC1",
+      "n_patients": 22,
+      "n_cycles_planned": "doxorubicin only",
+      "regimen_components": [
+        "A"
+      ],
+      "drug_classes": [
+        "anthracycline"
+      ],
+      "is_completed_protocol": false,
+      "note": "BC1 BIG 2-98 Arm A1 partial (or AC patients who omitted cyclophosphamide)"
+    },
+    "BC1::CMF_ONLY": {
+      "trial": "BC1",
+      "n_patients": 2,
+      "n_cycles_planned": "CMF only",
+      "regimen_components": [
+        "CMF"
+      ],
+      "drug_classes": [
+        "alkylating",
+        "antimetabolite"
+      ],
+      "is_completed_protocol": false,
+      "note": "BC1 patients who skipped anthracycline phase"
+    },
+    "BC1::NO_CHEMO": {
+      "trial": "BC1",
+      "n_patients": 22,
+      "n_cycles_planned": "0 cycles",
+      "regimen_components": [],
+      "drug_classes": [],
+      "is_completed_protocol": false,
+      "note": "BC1 randomized but never received chemotherapy (consent withdrawal or ineligibility)"
+    },
+    "BC2::AC_T": {
+      "trial": "BC2",
+      "n_patients": 1648,
+      "n_cycles_planned": "4 AC + 4 docetaxel",
+      "regimen_components": [
+        "AC_to_T"
+      ],
+      "drug_classes": [
+        "anthracycline",
+        "alkylating",
+        "taxane"
+      ],
+      "is_completed_protocol": true,
+      "note": "BCIRG 005 / TAX 301 sequential AC -> docetaxel arm (HER2neu-negative node-positive)"
+    },
+    "COLO::PLACEBO_FOLFIRI": {
+      "trial": "COLO",
+      "n_patients": 610,
+      "n_cycles_planned": "until progression / toxicity",
+      "regimen_components": [
+        "FOLFIRI"
+      ],
+      "drug_classes": [
+        "antimetabolite",
+        "topoisomerase_I_inhibitor",
+        "rescue_modulator",
+        "placebo"
+      ],
+      "is_completed_protocol": true,
+      "note": "VELOUR placebo control arm: q14d FOLFIRI + IV placebo (NOT aflibercept). Treat-to-progression."
+    },
+    "PROSTATE::MITOXANTRONE_PRED": {
+      "trial": "PROSTATE",
+      "n_patients": 371,
+      "n_cycles_planned": "up to 10 cycles q21d",
+      "regimen_components": [
+        "MITOX_PRED"
+      ],
+      "drug_classes": [
+        "anthracenedione",
+        "corticosteroid"
+      ],
+      "is_completed_protocol": true,
+      "note": "TROPIC mitoxantrone+prednisone control arm (NOT cabazitaxel)"
+    }
+  },
+  "drugs": {
+    "DOXORUBICIN": {
+      "atc_l1": "L",
+      "drug_class": "anthracycline",
+      "mechanism": "Topoisomerase II inhibitor + DNA intercalator",
+      "cardiotoxic": true
+    },
+    "EPIRUBICIN": {
+      "atc_l1": "L",
+      "drug_class": "anthracycline",
+      "mechanism": "Topoisomerase II inhibitor + DNA intercalator",
+      "cardiotoxic": true
+    },
+    "MITOXANTRONE": {
+      "atc_l1": "L",
+      "drug_class": "anthracenedione",
+      "mechanism": "Topoisomerase II inhibitor + DNA intercalator",
+      "cardiotoxic": true
+    },
+    "CYCLOPHOSPHAMIDE": {
+      "atc_l1": "L",
+      "drug_class": "alkylating",
+      "mechanism": "DNA cross-linking via active metabolite phosphoramide mustard"
+    },
+    "METHOTREXATE": {
+      "atc_l1": "L",
+      "drug_class": "antimetabolite",
+      "mechanism": "Dihydrofolate reductase (DHFR) inhibitor"
+    },
+    "FLUOROURACIL": {
+      "atc_l1": "L",
+      "drug_class": "antimetabolite",
+      "mechanism": "Thymidylate synthase inhibitor (5-FU)"
+    },
+    "DOCETAXEL": {
+      "atc_l1": "L",
+      "drug_class": "taxane",
+      "mechanism": "Microtubule stabilizer"
+    },
+    "PACLITAXEL": {
+      "atc_l1": "L",
+      "drug_class": "taxane",
+      "mechanism": "Microtubule stabilizer"
+    },
+    "IRINOTECAN": {
+      "atc_l1": "L",
+      "drug_class": "topoisomerase_I_inhibitor",
+      "mechanism": "Active metabolite SN-38 inhibits Topo I"
+    },
+    "LEUCOVORIN": {
+      "atc_l1": "V",
+      "drug_class": "rescue_modulator",
+      "mechanism": "Folinic acid; potentiates 5-FU"
+    },
+    "PREDNISONE": {
+      "atc_l1": "H",
+      "drug_class": "corticosteroid",
+      "mechanism": "Glucocorticoid receptor agonist"
+    },
+    "PLACEBO": {
+      "atc_l1": "OTH",
+      "drug_class": "placebo",
+      "mechanism": "Inert"
+    }
+  },
+  "regimens": {
+    "A": {
+      "drugs": [
+        "DOXORUBICIN"
+      ],
+      "cycle_days": 21,
+      "description": "Doxorubicin monotherapy (BIG 2-98 Arm A1 anthracycline phase)"
+    },
+    "AC": {
+      "drugs": [
+        "DOXORUBICIN",
+        "CYCLOPHOSPHAMIDE"
+      ],
+      "cycle_days": 21,
+      "description": "Doxorubicin + cyclophosphamide (q21d)"
+    },
+    "CMF": {
+      "drugs": [
+        "CYCLOPHOSPHAMIDE",
+        "METHOTREXATE",
+        "FLUOROURACIL"
+      ],
+      "cycle_days": 28,
+      "description": "Cyclophosphamide + methotrexate + 5-FU (q28d, sometimes oral cyclo days 1-14)"
+    },
+    "AC_to_T": {
+      "drugs": [
+        "DOXORUBICIN",
+        "CYCLOPHOSPHAMIDE",
+        "DOCETAXEL"
+      ],
+      "cycle_days": 21,
+      "description": "Sequential AC followed by docetaxel (q21d)"
+    },
+    "FOLFIRI": {
+      "drugs": [
+        "LEUCOVORIN",
+        "IRINOTECAN",
+        "FLUOROURACIL"
+      ],
+      "cycle_days": 14,
+      "description": "Leucovorin + irinotecan + 5-FU bolus + 5-FU 46h infusion (q14d)"
+    },
+    "MITOX_PRED": {
+      "drugs": [
+        "MITOXANTRONE",
+        "PREDNISONE"
+      ],
+      "cycle_days": 21,
+      "description": "Mitoxantrone q21d + prednisone PO daily"
+    }
+  },
+  "_data_validation": {
+    "arms_seen_in_data": {
+      "BC1::AC_CMF": 937,
+      "BC1::CMF_ONLY": 2,
+      "BC1::A_ONLY": 22,
+      "BC1::AC_ONLY": 10,
+      "BC1::NO_CHEMO": 22,
+      "BC2::AC_T": 1648,
+      "COLO::PLACEBO_FOLFIRI": 610,
+      "PROSTATE::MITOXANTRONE_PRED": 371
+    },
+    "drugs_seen_in_data": {
+      "FLUOROURACIL": 39088,
+      "LEUCOVORIN": 16769,
+      "IRINOTECAN": 16769,
+      "PLACEBO": 16769,
+      "CYCLOPHOSPHAMIDE": 13944,
+      "DOXORUBICIN": 10301,
+      "DOCETAXEL": 6115,
+      "METHOTREXATE": 5550,
+      "MITOXANTRONE": 3978,
+      "PREDNISONE": 3978,
+      "EPIRUBICIN": 9,
+      "PACLITAXEL": 4
+    },
+    "issues": []
+  }
+}

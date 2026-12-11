@@ -1,0 +1,64 @@
+{
+  "trial": "BC1",
+  "trial_id": "NCT00174655",
+  "trial_name": "BIG 2-98 / RP 56976-V-315",
+  "cycle_days_default": 21,
+  "max_delay_days": 14,
+  "max_reductions_per_drug": 1,
+  "regimens": {
+    "AC": {
+      "cycle_days": 21,
+      "drugs": [
+        {"drug": "DOXORUBICIN", "dose_value": 60.0, "dose_unit": "mg/m2", "route": "IV"},
+        {"drug": "CYCLOPHOSPHAMIDE", "dose_value": 600.0, "dose_unit": "mg/m2", "route": "IV"}
+      ]
+    },
+    "CMF": {
+      "cycle_days": 28,
+      "drugs": [
+        {"drug": "CYCLOPHOSPHAMIDE", "dose_value": 100.0, "dose_unit": "mg/m2", "route": "PO"},
+        {"drug": "METHOTREXATE", "dose_value": 40.0, "dose_unit": "mg/m2", "route": "IV"},
+        {"drug": "FLUOROURACIL", "dose_value": 600.0, "dose_unit": "mg/m2", "route": "IV"}
+      ]
+    }
+  },
+  "arm_to_regimen_sequence": {
+    "AC_CMF": ["AC", "AC", "AC", "AC", "CMF", "CMF", "CMF"],
+    "A_ONLY": ["AC", "AC", "AC", "AC"],
+    "AC_ONLY": ["AC", "AC", "AC", "AC"],
+    "CMF_ONLY": ["CMF", "CMF", "CMF"],
+    "NO_CHEMO": []
+  },
+  "dose_levels": {
+    "DOXORUBICIN": [60.0, 48.0],
+    "CYCLOPHOSPHAMIDE": [600.0, 480.0],
+    "METHOTREXATE": [40.0, 32.0],
+    "FLUOROURACIL": [600.0, 480.0]
+  },
+  "safety_thresholds": [
+    {"id": "ANC_grade4_or_FN", "test": "ANC", "lab_grade_min": 4, "action": "delay_then_gcsf"},
+    {"id": "PLT_grade3", "test": "PLT", "lab_grade_min": 3, "action": "delay"},
+    {"id": "AE_grade4_FN", "ae_term": "Febrile neutropenia", "ae_grade_min": 3, "action": "add_gcsf_prophylaxis"},
+    {"id": "AE_grade3_diarrhea", "ae_soc": "GI", "ae_term_keywords": ["DIARRHEA", "DIARRHOEA"], "ae_grade_min": 3, "action": "dose_reduce"},
+    {"id": "AE_grade3_stomatitis", "ae_term": "STOMATITIS", "ae_grade_min": 3, "action": "dose_reduce"},
+    {"id": "AE_grade2_neuropathy", "ae_soc": "NER", "ae_term_keywords": ["NEUROPATHY"], "ae_grade_min": 2, "action": "dose_reduce"},
+    {"id": "AE_grade3_neuropathy", "ae_soc": "NER", "ae_term_keywords": ["NEUROPATHY"], "ae_grade_min": 3, "action": "discontinue"},
+    {"id": "BILI_grade2", "test": "BILI", "lab_grade_min": 2, "action": "delay"},
+    {"id": "AST_grade3", "test": "AST", "lab_grade_min": 3, "action": "delay"},
+    {"id": "ALT_grade3", "test": "ALT", "lab_grade_min": 3, "action": "delay"}
+  ],
+  "off_treatment_triggers": [
+    {"id": "delay_exceeded", "rule": "treatment_delay_days > 14"},
+    {"id": "second_reduction", "rule": "reductions_per_drug > 1"},
+    {"id": "anaphylaxis", "rule": "ae_term == 'ANAPHYLAXIS' or ae_grade == 4 and ae_soc == 'IMM'"},
+    {"id": "chf_confirmed", "rule": "ae_term in ['HEART FAIL', 'CONGESTIVE_HEART_FAILURE']"}
+  ],
+  "supportive_care_rules": {
+    "gcsf_prophylaxis": {
+      "trigger": "after_first_FN_event",
+      "drug": "FILGRASTIM",
+      "schedule": "Day 4-11 of each subsequent cycle"
+    },
+    "antiemetic_default": "ondansetron + dexamethasone"
+  }
+}
