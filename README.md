@@ -1,5 +1,7 @@
 # AgenTwin — Code and Reproduction Guide
 
+![AgenTwin overview](assets/agentwin_overview.png)
+
 Code for the AAAI-27 paper *"Protocol-Guided Generation of Auditable
 Clinical-Trial Digital Twins"* by Lihong Wen, Mianxiong Dong, and Kaoru Ota.
 
